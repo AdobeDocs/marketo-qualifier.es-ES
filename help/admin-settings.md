@@ -26,9 +26,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df256cf271296b82fab2ed10725a0d6bd165e05b
+source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
 workflow-type: tm+mt
-source-wordcount: '1368'
+source-wordcount: '1540'
 ht-degree: 0%
 ---
 
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 Use **[!UICONTROL Configuración de administración]** para configurar integraciones de CRM, administrar el Centro de conocimiento y configurar la exclusión de correo electrónico.
 
-[!DNL Adobe Marketo Qualifier] se conecta a Salesforce o Microsoft Dynamics 365. La conexión proporciona a Account Qualification Agent (AQA) una vista coherente de los posibles clientes, las cuentas, los contactos, las actividades y los propietarios. Marketo Qualifier también puede escribir actividades de divulgación y estados de exclusión en CRM y sincronizar las actividades de divulgación con Marketo.
+[!DNL Adobe Marketo Qualifier] Se conecta a Salesforce o Microsoft Dynamics 365. La conexión proporciona a Account Qualification Agent (AQA) una vista coherente de los posibles clientes, las cuentas, los contactos, las actividades y los propietarios. Marketo Qualifier también puede escribir actividades de divulgación y estados de exclusión en CRM y sincronizar las actividades de divulgación con Marketo.
 
 Para configurar las conexiones de CRM, la asignación de campos y la sincronización de actividades, vaya a **[!UICONTROL Administración]** > **[!UICONTROL Configuración de administración]** > **[!UICONTROL Conexiones de CRM]**. Los usuarios estándar pueden utilizar los datos y filtros de CRM configurados, pero no pueden cambiar esta configuración. Para conectar un CRM por primera vez, consulte [Introducción](getting-started.md#connect-your-crm).
 
@@ -71,7 +71,7 @@ Marketo Qualifier lee usuarios, contactos, asignaciones de propietarios, posible
 
 >[!NOTE]
 >
->Los pasos de credenciales en [Introducción](getting-started.md#connect-your-crm) describen el acceso de lectura a objetos CRM. Si activa la sincronización de actividades o la reescritura de exclusión, trabaje con su administrador de CRM para conceder el acceso de escritura correspondiente requerido por su configuración de CRM.
+>Los pasos de credenciales en [Introducción](getting-started.md#connect-your-crm) describen el acceso de lectura a objetos CRM. Para conceder el acceso de escritura correspondiente requerido por la configuración de CRM, trabaje con el administrador de CRM si activa la sincronización de actividades o la reescritura de exclusión.
 
 ## Asignar campos CRM (asignación de entrada)
 
@@ -79,23 +79,33 @@ Una vez conectado el CRM, seleccione **[!UICONTROL Administrar]** para la conexi
 
 1. Seleccione **[!UICONTROL Agregar sección]**.
 1. Introduzca un nombre de sección y una descripción.
-1. Seleccione un tipo de entidad. **[!UICONTROL Clientes potenciales]** está seleccionado de forma predeterminada. También están disponibles **[!UICONTROL Contactos]**, **[!UICONTROL Cuentas]** y **[!UICONTROL Oportunidades]**.
+1. Seleccione un tipo de entidad. El sistema selecciona **[!UICONTROL Prospects]** de forma predeterminada. También están disponibles **[!UICONTROL Contactos]**, **[!UICONTROL Cuentas]** y **[!UICONTROL Oportunidades]**.
 1. Para importar campos de CRM, seleccione los campos.
 
    Cada fila de campo muestra su **[!UICONTROL nombre para mostrar]**, **[!UICONTROL nombre de campo]** y **[!UICONTROL tipo de datos]**.
 
 1. Active **[!UICONTROL Filtrable]** para cada campo de cliente potencial, contacto, cuenta u oportunidad que desee poner a disposición como filtro en la lista de **[!UICONTROL clientes potenciales]** y en [Segmentación de flujo de trabajo saliente](outbound-workflows.md#step-2-configure-targeting-filters).
+
+   Los tipos compatibles incluyen campos que se vinculan a otro registro CRM: Propietario, Campaña o Cuenta principal, o campos numéricos, como No. de Empleados. Un campo se puede filtrar si su tipo de datos admite el filtrado o si ya se utiliza en otra sección.
+
 1. Previsualice la sección y seleccione **[!UICONTROL Agregar]**.
 
 Los campos asignados aparecen en las áreas correspondientes de Marketo Qualifier:
 
 * Los campos de clientes potenciales aparecen en la ficha **[!UICONTROL Persona]**.
+* Los campos de contacto asignados se pueden mostrar como columnas en la lista **[!UICONTROL Posibles clientes]**. Los campos de contacto y cuenta filtrables también están disponibles como filtros de posibles clientes, con la misma configuración que la lista **[!UICONTROL Contactos]**.
 * Los campos de cuenta aparecen en la ficha **[!UICONTROL Cuenta]**. En una sección con el tipo de entidad **[!UICONTROL Cuentas]**, haga que los campos sean filtrables para que los representantes puedan filtrar los contactos por los atributos de su cuenta asociada, como sector, región o tipo de cuenta.
 * Los campos de oportunidad aparecen en la sección **[!UICONTROL Oportunidad de cuenta]**. Los campos de oportunidad que se pueden filtrar también aparecen como sus propias columnas en **[!UICONTROL Mis contactos de oportunidad]**, con etiquetas como **[!UICONTROL Etapa (oportunidad)]** para distinguirlos de los campos de contacto.
+
+Los campos vinculados a otro registro CRM muestran el nombre del registro vinculado en listas de clientes potenciales, en páginas de clientes potenciales y en tokens de personalización de correo electrónico.
 
 El filtrado de campos de cuenta está disponible para Salesforce y Microsoft Dynamics 365. Los representantes pueden combinar los campos filtrables de cuenta, contacto y oportunidad para encontrar contactos y definir los criterios de segmentación del flujo de trabajo saliente.
 
 ## Configuración de la sincronización de actividades (asignación saliente)
+
+La sincronización de actividades escribe las actividades de correo electrónico y el seguimiento de ventas de los flujos de trabajo salientes en la persona coincidente de [!DNL Marketo Engage]. Más allá del seguimiento de la participación por correo electrónico, registra **[!UICONTROL Reunión de ventas reservada]**, **[!UICONTROL Actividad de ventas de LinkedIn]** y **[!UICONTROL Llamada de teléfono de ventas]** cuando los representantes completan esas tareas.
+
+Las actividades incluyen el nombre del flujo de trabajo saliente, el representante y los detalles de la reunión o tarea. Los especialistas en marketing pueden utilizarlas en listas inteligentes, campañas, puntuación e informes. Se graban automáticamente en segundo plano y están disponibles en Norteamérica, EMEA y Australia. Para obtener detalles de la actividad y un ejemplo de lista inteligente, consulte [Configurar la sincronización de actividades](integrations.md#configure-activity-sync-outbound-mapping).
 
 1. De **[!UICONTROL conexiones CRM]**, seleccione **[!UICONTROL Administrar]** para el CRM conectado.
 1. Abrir **[!UICONTROL asignación saliente]**.
@@ -105,7 +115,7 @@ Cuando la sincronización de actividades está desactivada, Marketo Qualifier si
 
 ## Configurar reglas de sincronización de CRM
 
-Marketo Qualifier puede escribir las actualizaciones de estado de los posibles clientes en Salesforce y Microsoft Dynamics automáticamente a medida que un posible cliente avanza a través de un flujo de trabajo saliente, de modo que los representantes ya no actualicen el CRM manualmente.
+Marketo Qualifier puede volver a escribir las actualizaciones de estado de los posibles clientes en Salesforce y Microsoft Dynamics automáticamente cuando un posible cliente avanza a través de un flujo de trabajo saliente, de modo que los representantes ya no actualicen el CRM manualmente.
 
 ### Qué hacen las reglas de sincronización CRM
 
@@ -117,7 +127,7 @@ Las actualizaciones se activan en estos momentos del flujo de trabajo saliente:
 * Eliminado por un representante o flujo de trabajo completado sin respuesta
 * Exclusión o correo electrónico devuelto
 
-Los valores de campo se pueden personalizar con tokens dinámicos para que la actualización de CRM refleje los recorridos reales del cliente potencial en lugar de un valor estático. Los tokens están disponibles para obtener detalles como el nombre del representante, el nombre del flujo de trabajo saliente y la fecha y hora de la reunión.
+Los valores de campo se pueden personalizar con tokens dinámicos para que la actualización de CRM refleje los recorridos reales del cliente potencial en lugar de un valor estático. Los tokens proporcionan detalles como el nombre del representante, el nombre del flujo de trabajo saliente y la fecha y hora de la reunión.
 
 Solo se escriben valores compatibles con CRM, un campo con error no bloquea los demás y los problemas temporales se reintentan automáticamente. Se realiza un seguimiento de cada actualización para poder ver qué se sincroniza y qué necesita atención.
 
@@ -129,7 +139,7 @@ Para configurar las reglas de sincronización de CRM:
 1. Seleccione **[!UICONTROL Administrar]** para el CRM conectado, luego seleccione **[!UICONTROL Reglas de sincronización]**.
 1. Elija la entidad y los campos de CRM de destino, asígnelos al flujo de trabajo momentos antes y active la opción.
 
-Con las reglas de sincronización de CRM configuradas, los equipos de ventas ven un estado preciso, personalizado y actualizado en todos los posibles clientes, contactos, cuentas y oportunidades en cada fase, con menos retraso de datos y trabajo manual.
+Con las reglas de sincronización de CRM configuradas, los equipos de ventas ven un estado preciso y actualizado para los posibles clientes, contactos, cuentas y oportunidades, lo que reduce el retraso de datos y el trabajo manual.
 
 ## Creación de un manual de centro de conocimiento {#knowledge-center}
 
@@ -153,7 +163,7 @@ Cada documento cargado también muestra su estado de procesamiento, como **[!UIC
 Cuando el manual está listo, los representantes pueden utilizarlo en dos lugares:
 
 * **Mensajes de correo electrónico salientes**: en un mensaje de punto de contacto, asigne un nombre al documento y describa el contexto que se va a utilizar. Por ejemplo, escriba `Use the ABC positioning guide from the Knowledge Center and focus on the security value proposition`. Consulte [Configurar puntos de contacto](outbound-workflows.md#step-3-generate-and-review-touchpoints).
-* **Chat de IA**: consulta el Centro de conocimiento en tu pregunta. Por ejemplo, escriba `From the Knowledge Center, help me position our security solution for ABC Corp before tomorrow's call`. Consulte [Chat de IA](ai-assistant.md).
+* **Chat de IA**: consulta el Centro de conocimiento en tu pregunta. Por ejemplo, escriba `From the Knowledge Center, help me position the security solution for ABC Corp before tomorrow's call`. Consulte [Chat de IA](ai-assistant.md).
 
 En ambos casos, el contenido generado refleja la mensajería en su manual en lugar de la investigación genérica.
 
@@ -161,12 +171,12 @@ En ambos casos, el contenido generado refleja la mensajería en su manual en lug
 
 1. En el panel de navegación izquierdo, expanda **[!UICONTROL Administración]** y seleccione **[!UICONTROL Configuración de administración]**.
 1. Seleccione **[!UICONTROL Configuración de correo electrónico]** en **[!UICONTROL Cumplimiento]**.
-1. Active **[!UICONTROL Incluir vínculo de no participación en cada correo electrónico]** para anexar un pie de página de cancelación de suscripción a los correos electrónicos salientes.
-1. En **[!UICONTROL Plantilla de mensaje de exclusión]**, escriba el texto del pie de página. Incluya el token `{opt_out_link}` donde debería aparecer el vínculo para cancelar la suscripción.
+1. Para anexar un pie de página de cancelación de suscripción a correos electrónicos salientes, activa **[!UICONTROL Incluir vínculo de no participación en cada correo electrónico]**.
+1. En **[!UICONTROL Plantilla de mensaje de exclusión]**, escriba el texto del pie de página. Incluya el token `{opt_out_link}` donde aparece el vínculo para cancelar la suscripción.
 
 La configuración se guarda automáticamente.
 
-Cuando un cliente potencial selecciona el vínculo, Marketo Qualifier deja de enviarle correos electrónicos y sincroniza el estado de exclusión con el CRM conectado. Marketo Qualifier también reconoce solicitudes claras de exclusión en la respuesta de correo electrónico de un cliente potencial, como &quot;por favor, deje de enviarme correos electrónicos&quot; o &quot;cancelar la suscripción&quot;, y marca al cliente potencial como excluido automáticamente. Se aplican el mismo estado **[!UICONTROL exclusión]** y el mismo distintivo, y no se envían más puntos de contacto. No se necesita ninguna configuración adicional. Las respuestas que no piden claramente detenerse, como &quot;no ahora mismo&quot;, no se tratan como exclusiones. Ver [solicitudes de exclusión en las respuestas](outbound-workflows.md#opt-out-requests-in-replies).
+Cuando un cliente potencial selecciona el vínculo, Marketo Qualifier deja de enviarle correos electrónicos y sincroniza el estado de exclusión con el CRM conectado. Marketo Qualifier reconoce las solicitudes de exclusión en la respuesta de correo electrónico de un cliente potencial, como &quot;por favor, deje de enviarme correos electrónicos&quot; o &quot;cancelar la suscripción&quot;, y marca al cliente potencial como excluido. Se aplican el mismo estado **[!UICONTROL exclusión]** y el mismo distintivo, y no se envían más puntos de contacto. No se necesita ninguna configuración adicional. Las respuestas que no piden claramente detenerse, como &quot;no ahora mismo&quot;, no se tratan como exclusiones. Ver [solicitudes de exclusión en las respuestas](outbound-workflows.md#opt-out-requests-in-replies).
 
 ## Referencia: Parámetros de API de muestra
 

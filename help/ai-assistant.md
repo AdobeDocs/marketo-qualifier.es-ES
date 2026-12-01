@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: bbbea26f-9621-49eb-9ab8-e06fb3bbce8c
     internal-label: Artificial intelligence
-source-git-commit: ab54d20ccc80d88c3592d89c9f43feeb062ed82c
+source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '738'
 ht-degree: 1%
 ---
 
@@ -64,9 +64,9 @@ Utilice el chat de IA para estos tipos de tareas:
 
 ## Consulte AI Chat en sus datos conectados
 
-El chat de IA puede responder a preguntas sobre los datos de inteligencia de su empresa, [!DNL Marketo Qualifier], CRM, [!DNL Marketo], [!DNL Marketo Optimizer] y. Haga una pregunta en lenguaje sencillo para buscar información o recuperar contexto. Estas búsquedas de datos conectados leen los datos e informan sobre ellos; no crean, editan ni inician programas o campañas.
+El chat de IA puede responder a preguntas sobre los datos de inteligencia de su empresa, [!DNL Marketo Qualifier], CRM, [!DNL Marketo], [!DNL Marketo Optimizer] y. Formule una pregunta para buscar información o recuperar contexto. Estas búsquedas de datos conectados leen los datos e informan sobre ellos; no crean, editan ni inician programas o campañas.
 
-A continuación se muestran algunos ejemplos de indicadores. Cuanto más específico sea en el mensaje, más centrados estarán los resultados.
+A continuación se muestran algunos ejemplos de indicadores. Cuanto más específico sea el mensaje, más centrados estarán los resultados.
 
 Perspectivas y cuentas:
 
@@ -113,10 +113,10 @@ Inteligencia de la empresa:
 ### Alcance y límites actuales
 
 * Las búsquedas de datos conectadas leen sus datos e informan sobre ellos. No crean un programa, inician una campaña ni editan un registro CRM.
-* En [Audiencia inteligente (Beta)](smart-audience.md), el chat admite acciones en la lista de audiencias, como guardar una lista, agregar columnas de información, filtrar y priorizar cuentas y posibles clientes, y agregar posibles clientes seleccionados a un flujo de trabajo saliente existente. Esto no escribe en CRM ni reemplaza la revisión y aprobación por correo electrónico.
+* En [Audiencia inteligente (Beta)](smart-audience.md), el chat admite acciones en la lista de audiencias, como guardar, filtrar y agregar posibles clientes a un flujo de trabajo saliente existente. Esta acción no escribe en CRM ni reemplaza la revisión y aprobación por correo electrónico.
 * AI Chat busca información; no es una herramienta de creación de informes. No genera análisis ni tendencias del estilo [!DNL Marketo] a lo largo del tiempo, como el estado del correo electrónico del trimestre o una lista de posibles clientes creados en los últimos 10 días. Use los informes [!DNL Marketo] nativos para estas tareas.
 
-## Respuestas básicas en su guía de estrategias
+## Basar las respuestas en su guía
 
 Para usar tu manual de [Centro de conocimientos](admin-settings.md#knowledge-center), consulta el Centro de conocimientos en tu pregunta. Por ejemplo:
 

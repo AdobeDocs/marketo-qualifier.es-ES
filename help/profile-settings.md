@@ -19,10 +19,10 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: ab54d20ccc80d88c3592d89c9f43feeb062ed82c
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '396'
-ht-degree: 3%
+source-wordcount: '451'
+ht-degree: 2%
 ---
 
 # Configuración de perfil
@@ -36,8 +36,7 @@ En el panel de navegación izquierdo, expanda **[!UICONTROL Configuración]** y 
 En la pestaña **[!UICONTROL Configuración de correo electrónico]**, configure las conexiones de correo electrónico.
 
 * **[!UICONTROL Conexiones de correo electrónico]**: seleccione Microsoft Outlook o Google y siga el proceso de inicio de sesión. Consulte [Conectar Outlook](integrations.md#connect-outlook) para obtener acceso que usted apruebe y la ruta de aprobación del administrador, si es necesario.
-* **[!UICONTROL Firma de correo electrónico]**: agregue o actualice la firma utilizada en los correos electrónicos generados. Incluya su vínculo [reserva de reuniones](outbound-workflows.md#meeting-booking) para que los posibles clientes puedan programar su hora con usted.
-* **[!UICONTROL Vínculo de reserva de reunión]** - Envíe una invitación a una reunión en sus correos electrónicos. Toma la dirección URL de la reunión.
+* **[!UICONTROL Firma de correo electrónico]**: agregue o actualice la firma utilizada en los correos electrónicos generados.
 
 ### Contexto de redacción de correo electrónico
 
@@ -59,11 +58,15 @@ De forma predeterminada, los borradores utilizan un contexto de estilo house, po
 
 ## Configuración del calendario
 
-En la ficha **[!UICONTROL Configuración del calendario]**, establezca la zona horaria y la disponibilidad.
+Al conectar un calendario, se configura la página de reservas personal y el vínculo de reserva en [!DNL Adobe Marketo Qualifier]. Los clientes potenciales ven sus horas de apertura en su propia zona horaria. Marketo Qualifier agrega el vínculo de reserva a los correos electrónicos de asistencia, por lo que no es necesario crear ni pegar una dirección URL de programación.
 
-* **[!UICONTROL Conexión del calendario]**—Seleccione **[!UICONTROL Conectar]** y siga el proceso de inicio de sesión de Microsoft.
-* **[!UICONTROL Correo electrónico de confirmación de la reunión]**: defina el asunto y el cuerpo del mensaje de correo electrónico de confirmación que recibe un posible cliente después de reservar una reunión.
+En la ficha **[!UICONTROL Configuración del calendario]**, conecte el calendario y configure las preferencias de la reunión.
+
+* **[!UICONTROL Conexión del calendario]**—Seleccione **[!UICONTROL Conectarse a Outlook]** o **[!UICONTROL Conectarse a Google]** y siga el proceso de inicio de sesión.
+* **[!UICONTROL Correo electrónico de confirmación de la reunión]**: defina el asunto y el cuerpo del mensaje de correo electrónico de confirmación que recibe un posible cliente después de reservar una reunión. Para agregar un vínculo de equipos a la reunión, seleccione **[!UICONTROL Incluir vínculo de reunión de Microsoft Teams]**.
 * **[!UICONTROL Preferencias]**: establezca la longitud de reunión predeterminada y el búfer entre reuniones.
+
+Las horas de apertura siguen la configuración de [disponibilidad del calendario](#calendar-availability). Para conocer la experiencia de reserva de clientes potenciales y cómo se registran las reservas, consulte [Reserva de reuniones](outbound-workflows.md#meeting-booking).
 
 Si desconecta el calendario:
 
@@ -75,8 +78,8 @@ Si desconecta el calendario:
 
 La disponibilidad del calendario en Adobe Marketo Qualifier se basa en dos entradas:
 
-* Calendario de trabajo conectado, como Outlook o Gmail
-* Las reglas de disponibilidad y de franja horaria de **[!UICONTROL Configuración del calendario]**
+* Su calendario conectado de Outlook o Google
+* Las reglas de disponibilidad y de franja horaria de **[!UICONTROL Disponibilidad del calendario]**
 
 Marketo Qualifier lee el estado de disponibilidad, no los detalles del evento, del calendario conectado. Combina este estado con las reglas para determinar los espacios de tiempo que los posibles clientes pueden reservar.
 

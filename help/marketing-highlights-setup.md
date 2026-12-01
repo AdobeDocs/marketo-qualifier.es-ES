@@ -21,9 +21,9 @@ level_v2:
 topic_v2:
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
 workflow-type: tm+mt
-source-wordcount: '1011'
+source-wordcount: '1010'
 ht-degree: 2%
 ---
 
@@ -33,10 +33,10 @@ Envíe posibles clientes de [!DNL Adobe Marketo Engage] a [!DNL Adobe Marketo Qu
 
 El paso de flujo funciona con ambos tipos de campañas inteligentes:
 
-* **Las campañas de Déclencheur** envían participación a medida que se producen, como aperturas y clics en correos electrónicos, clics en vínculos, rellenos de formularios y visitas a páginas web.
+* **Las campañas de Déclencheur** envían participación a medida que se producen, como aperturas de correo electrónico, clics en vínculos, rellenos de formularios o visitas a páginas web.
 * **Campañas por lotes** envían los posibles clientes aptos cada vez que se ejecuta la campaña.
 
-Cuando un posible cliente coincide con los criterios de segmentación de un flujo de trabajo saliente, Marketo Qualifier recomienda el posible cliente a su propietario en el CRM conectado. El representante propietario revisa y aprueba el posible cliente antes de la inscripción y el contacto. Los posibles clientes no se inscriben automáticamente.
+Cuando un posible cliente coincide con los criterios de segmentación de un flujo de trabajo saliente, Marketo Qualifier recomienda el posible cliente a su propietario en el CRM conectado. El representante asignado revisa y aprueba el posible cliente antes de la inscripción y el contacto. Los posibles clientes no se inscriben automáticamente.
 
 Marketing Highlights está disponible en todas las regiones de producción: Norteamérica, EMEA y Australia.
 
@@ -45,11 +45,11 @@ Marketing Highlights está disponible en todas las regiones de producción: Nort
 Confirme estos requisitos previos antes de agregar el paso de flujo:
 
 * Un administrador de Marketo ha activado **[!UICONTROL Enviar a Marketo Qualifier]** para su instancia de Marketo Engage en **[!UICONTROL Administrador]**.
-* Marketo Qualifier está [conectado a Salesforce o Microsoft Dynamics 365](getting-started.md#connect-your-crm), por lo que cada posible cliente puede coincidir con su propietario de CRM.
+* Marketo Qualifier está [conectado a Salesforce o Microsoft Dynamics 365](getting-started.md#connect-your-crm), por lo que cada posible cliente puede coincidir con el propietario de CRM.
 
 >[!IMPORTANT]
 >
->El paso de flujo **[!UICONTROL Enviar a Marketo Qualifier]** no requiere credenciales de webhook, extremo de URL o API. No necesita acceder a Adobe Developer Console para utilizarlo. Si el paso de flujo no está disponible, póngase en contacto con el administrador de Marketo.
+>El paso de flujo **[!UICONTROL Enviar a Marketo Qualifier]** no requiere credenciales de webhook, extremo de URL o API. Para utilizarlo, no necesita acceder a Adobe Developer Console. Si el paso de flujo no está disponible, póngase en contacto con el administrador de Marketo.
 
 ## Envío de posibles clientes con una campaña inteligente {#send-leads-with-a-smart-campaign}
 
@@ -65,9 +65,9 @@ Utilice una campaña inteligente existente o cree una para los posibles clientes
 1. Active la campaña de déclencheur o ejecute o programe la campaña por lotes.
 1. En Marketo Qualifier, abra **[!UICONTROL Posibles clientes]** > **[!UICONTROL Aspectos destacados del marketing]** para revisar los posibles clientes y su actividad.
 
-   La actividad muestra cómo llegó un posible cliente, por ejemplo **[!UICONTROL Se agregó desde la campaña por lotes]**.
+   La actividad muestra cómo llegó un posible cliente; por ejemplo, **[!UICONTROL Se agregó desde la campaña por lotes]**.
 
-Los posibles clientes que coinciden con los criterios de segmentación de un flujo de trabajo saliente solo se recomiendan a su propietario de CRM. Para revisar las recomendaciones, abra **[!UICONTROL Tareas]** > **[!UICONTROL Sugerencias del agente]**. Ver [Obtener recomendaciones de aspectos destacados del marketing](outbound-workflows.md#automatically-enroll-prospects-from-marketing-highlights) y [sugerencias de agentes](tasks.md#agent-suggestions).
+Los posibles clientes que coinciden con los criterios de segmentación de un flujo de trabajo saliente solo se recomiendan al propietario de CRM. Para revisar las recomendaciones, abra **[!UICONTROL Tareas]** > **[!UICONTROL Sugerencias del agente]**. Ver [Obtener recomendaciones de aspectos destacados del marketing](outbound-workflows.md#automatically-enroll-prospects-from-marketing-highlights) y [sugerencias de agentes](tasks.md#agent-suggestions).
 
 ## Configuraciones de webhook existentes {#existing-webhook-setups}
 
@@ -89,7 +89,7 @@ Para crear las credenciales:
 1. Seleccione **[!UICONTROL Agregar API]**, seleccione **[!UICONTROL API de Experience Platform]** y, a continuación, seleccione **[!UICONTROL Siguiente]**.
 1. Elija **[!UICONTROL Servidor a servidor OAuth]** como tipo de autenticación y, a continuación, seleccione **[!UICONTROL Siguiente]**.
 
-   **[!UICONTROL OAuth Server-to-Server]** permite que [!DNL Marketo] llame a la API de Marketo Qualifier directamente desde su servidor, sin que sea necesario que una persona inicie sesión.
+   **[!UICONTROL Servidor a servidor OAuth]** Permite que [!DNL Marketo] llame a la API de Marketo Qualifier directamente desde su servidor, sin que sea necesario que una persona inicie sesión.
 
 1. Escriba un nombre de credencial de 45 caracteres o menos, como `Marketo Qualifier Marketing Highlights Creds`.
 1. Para asociar el perfil de producto, selecciónelo y después seleccione **[!UICONTROL Guardar la API configurada]**.
@@ -97,7 +97,7 @@ Para crear las credenciales:
 
 >[!WARNING]
 >
->Mantenga el secreto del cliente en privado. Trátela como una contraseña y no la envíe por correo electrónico. Utilice el canal seguro aprobado de su organización para compartirlo con quien configure el webhook.
+>Mantenga el secreto del cliente en privado. Trátelo como una contraseña y no lo envíe por correo electrónico. Utilice el canal seguro aprobado de su organización para compartirlo con quien configure el webhook.
 
 ### Parte B: Recopilar el punto final y los identificadores {#part-b-gather-your-endpoint-and-identifiers}
 
@@ -125,7 +125,7 @@ Para crear el webhook:
 1. Seleccione **[!UICONTROL Nuevo webhook]**.
 1. Establece **[!UICONTROL URL]** a la URL de punto final para tu región desde [Parte B](#part-b-gather-your-endpoint-and-identifiers).
 1. Establecer **[!UICONTROL tipo de solicitud]** en `POST`.
-1. Establezca la codificación de token de solicitud **[!UICONTROL 1&rbrace; en `JSON`.]** Esta configuración es obligatoria.
+1. Establezca la codificación de token de solicitud **[!UICONTROL 1} en `JSON`.]** Esta configuración es obligatoria.
 1. Pegue la plantilla de carga útil siguiente en **[!UICONTROL Template]**. Use **[!UICONTROL Insertar token]** de [!DNL Marketo] para que coincidan con los nombres de campo de su instancia.
 
    >[!NOTE]
