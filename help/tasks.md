@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: b5520579-b31f-4df7-9281-f0d9f91e2edc
     internal-label: Customer engagement
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '1172'
+source-wordcount: '1225'
 ht-degree: 0%
 ---
 
@@ -75,6 +75,8 @@ Hay dos acciones disponibles en el encabezado del panel de trabajo:
 
 * **[!UICONTROL Marcar como completado]**: utilice esta acción después de realizar la llamada, enviar el mensaje de correo electrónico o revisar los mensajes de correo electrónico. La cola avanza a la siguiente tarea.
 * **[!UICONTROL Omitir]**: utilice esta acción cuando no pueda completar el paso pero desee mantener al cliente prospecto en el flujo de trabajo saliente. El cliente potencial avanza al siguiente paso de cadencia.
+
+Cuando la [sincronización de actividades](integrations.md#configure-activity-sync-outbound-mapping) está activada, al marcar una llamada de teléfono o la finalización de una tarea de LinkedIn InMail se registra automáticamente una actividad de **[!UICONTROL Llamada de ventas]** o **[!UICONTROL Actividad de ventas de LinkedIn]** en la persona coincidente de [!DNL Marketo Engage]. La actividad incluye el nombre del flujo de trabajo saliente, el representante y las notas de la llamada o el contenido de InMail. No es necesario que registre la actividad por separado.
 
 Las tareas de llamada telefónica y LinkedIn In InMail se pueden omitir automáticamente si permanecen abiertas más allá del umbral configurado. Una omisión automática hace avanzar al posible cliente a través de la cadencia y no afecta a los puntos de contacto de correo electrónico programados.
 

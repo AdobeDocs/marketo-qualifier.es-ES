@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Artificial intelligence
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
 workflow-type: tm+mt
-source-wordcount: '3140'
+source-wordcount: '3496'
 ht-degree: 0%
 ---
 
@@ -58,12 +58,12 @@ En las siguientes secciones se explica cómo crear un flujo de trabajo saliente,
 
 ## Crear un flujo de trabajo saliente
 
-La experiencia de configuración compacta organiza la configuración del flujo de trabajo en torno al objetivo, el objetivo, los puntos de contacto y la configuración. Utilice la sección de navegación para desplazarse entre ellos. Después de guardar el flujo de trabajo, añada clientes potenciales para generar sus correos electrónicos.
+La experiencia de configuración compacta organiza la configuración del flujo de trabajo en torno al objetivo, el objetivo, los puntos de contacto y la configuración. Utilice la sección de navegación para desplazarse entre ellos. Para generar correos electrónicos, guarde el flujo de trabajo y añada clientes potenciales.
 
 1. En el panel de navegación izquierdo, seleccione **[!UICONTROL Flujos de trabajo de salida]**.
 1. En la ficha **[!UICONTROL Examinar]**, seleccione **[!UICONTROL + Crear flujo de trabajo saliente]** en la esquina superior derecha.
 
-Los administradores pueden asignar el flujo de trabajo saliente a un compañero de equipo en lugar de a ellos mismos. Antes de iniciar el flujo de trabajo, seleccione **[!UICONTROL Asignar usuario]** en el menú desplegable y elija al compañero de equipo.
+Los administradores pueden asignar el flujo de trabajo saliente a un compañero de equipo en lugar de al administrador. Antes de iniciar el flujo de trabajo, seleccione **[!UICONTROL Asignar usuario]** en el menú desplegable y elija el usuario asignado.
 
 ### Defina su objetivo {#step-1-define-your-goal}
 
@@ -76,13 +76,13 @@ El objetivo define el resultado deseado y guía la segmentación, la cadencia y 
 
 Indique un resultado específico en la meta. Por ejemplo, escriba `Book a 15-minute discovery call with marketing leaders evaluating campaign automation` en lugar de `Promote campaign automation`.
 
-La IA conserva los requisitos en el objetivo exactamente en los puntos de contacto generados. Incluya frases exactas, líneas de apertura o cierre obligatorias, sesiones con nombre y fechas, o una estructura específica cuando el contenido generado debe conservarlas.
+La IA conserva los requisitos de objetivo exactamente en los puntos de contacto generados. Incluya frases exactas, líneas de apertura o cierre obligatorias, sesiones con nombre y fechas, o una estructura específica cuando el contenido generado debe conservarlas.
 
 ### Configuración de filtros de direccionamiento {#step-2-configure-targeting-filters}
 
 Los filtros de segmentación definen qué clientes potenciales son aptos. Cuando se agregan perspectivas más adelante, sólo aparecen en la lista de selección los posibles clientes que coinciden con estos filtros.
 
-Describa los posibles clientes o contactos de CRM a los que desea ponerse en contacto en un lenguaje sencillo. Por ejemplo, escriba `Contacts with open opportunities closing in the next 30 days` o use un mensaje de ejemplo integrado para comenzar. [!DNL Adobe Marketo Qualifier] convierte la descripción en filtros que puede revisar y editar antes de guardar. Si parte de la descripción no se puede convertir en un filtro, se marca para que pueda revisar la condición en lugar de ignorarla sin saberlo.
+Describa los posibles clientes o contactos de CRM a los que desea ponerse en contacto en un lenguaje sencillo. Por ejemplo, escriba `Contacts with open opportunities closing in the next 30 days` o use un mensaje de ejemplo integrado. [!DNL Adobe Marketo Qualifier] convierte la descripción en filtros que puede revisar y editar antes de guardar. Si parte de la descripción no se puede convertir en un filtro, se marca para que pueda revisar la condición en lugar de ignorarla sin saberlo.
 
 El generador de filtros usa la misma experiencia que [Filtros de resaltados de marketing](prospects.md#filter-by-marketing-highlights) en la página de clientes potenciales. Utilícela para agregar, editar o borrar condiciones.
 
@@ -94,7 +94,7 @@ El generador de filtros usa la misma experiencia que [Filtros de resaltados de m
 
 Los objetivos pueden utilizar el tipo de actividad, la puntuación, la clasificación y otros atributos disponibles. Combine criterios con [!DNL AND] o [!DNL OR] y use operadores como igual a, contiene, mayor que, menor que y entre.
 
-Todos los filtros de las listas **[!UICONTROL Posibles clientes]** y **[!UICONTROL Contactos]** se pueden usar en los objetivos, incluidos los campos de cuenta, los campos de oportunidad, el estado del flujo de trabajo saliente y las categorías de contactos como **[!UICONTROL Mis contactos de oportunidad]**. Los administradores eligen qué campos CRM se pueden filtrar en [asignación entrante](integrations.md#map-crm-fields-inbound-mapping).
+Todos los filtros de las listas **[!UICONTROL Posibles clientes]** y **[!UICONTROL Contactos]** se pueden usar en los objetivos, incluidos los campos de cuenta, oportunidad, registro vinculado y número, el estado del flujo de trabajo y las categorías de contactos. Los administradores eligen qué campos CRM se pueden filtrar en [asignación entrante](integrations.md#map-crm-fields-inbound-mapping).
 
 Todos los filtros de objetivo se guardan con el flujo de trabajo y se aplican automáticamente cuando se añaden posibles clientes. [Las sugerencias del agente](tasks.md#agent-suggestions) utilizan el mismo conjunto completo de filtros, por lo que los posibles clientes recomendados coinciden con los criterios de segmentación.
 
@@ -102,15 +102,15 @@ Todos los filtros de objetivo se guardan con el flujo de trabajo y se aplican au
 
 Un flujo de trabajo saliente puede evaluar los posibles clientes y la actividad de Marketing Highlights según sus criterios de segmentación. Envíe posibles clientes desde un déclencheur o lote de campañas inteligentes con el paso de flujo **[!UICONTROL Enviar a Marketo Qualifier]** en [!DNL Marketo Engage]. Ver [Configurar aspectos destacados de marketing](marketing-highlights-setup.md).
 
-Cuando coinciden los criterios, [!DNL Marketo Qualifier] resuelve el propietario del posible cliente de Salesforce o Microsoft Dynamics 365 y recomienda el posible cliente solo a ese representante. Los posibles clientes no se inscriben automáticamente.
+Cuando coinciden los criterios, [!DNL Marketo Qualifier] resuelve el propietario del posible cliente de Salesforce o Microsoft Dynamics 365 y recomienda el posible cliente solo al representante asignado. Los posibles clientes no se inscriben automáticamente.
 
 Las recomendaciones siguen esta secuencia:
 
-1. Un representante define los criterios de segmentación del flujo de trabajo.
+1. El representante define los criterios de segmentación del flujo de trabajo.
 1. Un posible cliente llega a Marketing Highlights desde una campaña inteligente de Marketo Engage.
 1. Marketo Qualifier hace coincidir el posible cliente con su propietario de CRM y evalúa el posible cliente y la actividad con los flujos de trabajo aptos del propietario.
-1. Cuando coinciden los criterios, el propietario recibe una recomendación en **[!UICONTROL Tareas]** > **[!UICONTROL Sugerencias del agente]**.
-1. El propietario revisa el cliente potencial recomendado y generó mensajes de correo electrónico, luego [aprueba e inscribe al cliente potencial](#approve-and-enroll-prospects) antes de que comience el contacto.
+1. Cuando coinciden los criterios, el propietario asignado recibe una recomendación en **[!UICONTROL Tareas]** > **[!UICONTROL Sugerencias del agente]**.
+1. El propietario asignado revisa el cliente potencial recomendado y genera mensajes de correo electrónico; a continuación, [aprueba e inscribe al cliente potencial](#approve-and-enroll-prospects) antes de que comience el contacto.
 
 Si otro representante ya se está poniendo en contacto con el posible cliente, [!DNL Marketo Qualifier] muestra una advertencia antes de que se inicie el alcance duplicado.
 
@@ -122,9 +122,15 @@ Los puntos de contacto utilizan un diseño de secuencia que facilita el análisi
 
 ![Puntos de contacto](assets/create-workflow-touchpoints.png){width="800" zoomable="yes"}
 
-Para leer su mensaje, expanda un punto de contacto de correo electrónico. El mensaje guía la IA a medida que escribe el correo electrónico de cada posible cliente, incluidos el tono, la longitud, el enfoque y el call to action.
+Para leer su mensaje, expanda un punto de contacto de correo electrónico. El mensaje guía la IA a medida que escribe el correo electrónico de cada posible cliente, incluidos el tono, la longitud, el enfoque y el CTA.
 
-Al escribir una barra diagonal `/`, aparece la lista de tokens definidos que puede utilizar para personalizar el correo electrónico.
+Para insertar un campo en el asunto o el cuerpo del correo electrónico, seleccione **[!UICONTROL Personalizar]** en el editor de correo electrónico. Los tokens de CRM y Marketo rellenan los valores de cliente potencial, con texto de reserva opcional para los valores que faltan.
+
+Para los posibles clientes, los tokens de contacto y cuenta utilizan los registros vinculados del posible cliente. Por ejemplo, utilice un token de puesto de trabajo de contacto para personalizar el correo electrónico de un posible cliente con la función del contacto vinculado. El selector de tokens identifica el objeto de origen para que pueda distinguir los campos de posible cliente, contacto y cuenta con el mismo nombre.
+
+Los tokens de CRM para campos que se vinculan a otro registro insertan el nombre de ese registro, como el nombre de la campaña, en lugar de su ID.
+
+Para insertar el vínculo de reserva, seleccione **[!UICONTROL Reserva de reunión]** e introduzca el texto del vínculo. Deje el texto vacío para mostrar **[!UICONTROL Reservar una reunión]**. Ver [reserva de reunión](#meeting-booking).
 
 #### Regeneración de la cadencia
 
@@ -158,7 +164,7 @@ La sección **[!UICONTROL Configuración]** controla cómo se ejecuta el flujo d
 1. Seleccione los días de la semana en los que se pueden enviar correos electrónicos. Para evitar envíos de fin de semana, selecciona solo los días de la semana en lugar de usar una configuración **[!UICONTROL Omitir fines de semana]** por separado.
 1. Elija si desea enviar durante las horas más activas de cada posible cliente.
 1. Para detener automáticamente los puntos de contacto de seguimiento una vez que el posible cliente reserve una reunión, active **[!UICONTROL Pausa para reserva de reuniones]**.
-1. Elija si desea utilizar la zona horaria de cada cliente potencial o el flujo de trabajo saliente **[!UICONTROL Timezone]** para el tiempo de envío. Si utiliza la zona horaria del flujo de trabajo saliente, confirme que coincide con la audiencia.
+1. Elija si desea utilizar la zona horaria de cada posible cliente o la del flujo de trabajo saliente **[!UICONTROL Time zone]** para el tiempo de envío. Si utiliza la zona horaria del flujo de trabajo saliente, confirme que coincide con la audiencia.
 1. En **[!UICONTROL Permisos]**, mantenga **[!UICONTROL Privado]** (predeterminado) o seleccione **[!UICONTROL Compartido con todos]**. Para obtener más información, consulte [Compartir un flujo de trabajo saliente](#share-an-outbound-workflow).
 1. Seleccione **[!UICONTROL Guardar y agregar clientes potenciales]** para abrir la vista de selección de clientes potenciales.
 
@@ -178,6 +184,11 @@ También puede agregar posibles clientes a un flujo de trabajo saliente existent
 
 1. Ajuste los filtros aquí si necesita expandir o reducir la lista.
 1. Seleccione los clientes potenciales mediante las casillas de verificación.
+
+   Utilice la casilla de verificación select-all para seleccionar prospectos de forma masiva. Para seleccionar un rango, seleccione un cliente potencial, mantenga pulsada la tecla Mayús y seleccione otro para incluir los clientes potenciales aptos entre ellos en el orden de lista actual.
+
+   Compruebe el recuento seleccionado antes de continuar. Puede anular la selección de posibles clientes individuales o borrar la selección. Su selección se mantiene mientras se desplaza por la misma lista o página y se transfiere a **[!UICONTROL Revisar puntos de contacto]**. Los clientes potenciales no elegibles siguen sin estar disponibles, con el motivo mostrado.
+
 1. Para iniciar la generación de correo electrónico por cliente potencial, seleccione **[!UICONTROL Siguiente: revisar los puntos de contacto]**.
 
 AI genera un correo electrónico personalizado para cada cliente potencial y punto de contacto de correo electrónico seleccionados. Los puntos de contacto de Phone y LinkedIn In InMail siguen siendo pasos programados. Para continuar trabajando durante la generación, seleccione **[!UICONTROL Notificar cuando esté listo]**.
@@ -186,7 +197,7 @@ Para cada cliente potencial, la IA combina el mensaje del punto de contacto con 
 
 Los correos electrónicos generados utilizan cualquier dato adicional guardado en un cliente potencial, incluidos los [campos personalizados importados con el cliente potencial](prospects.md#build-your-prospect-list), por lo que los borradores son más relevantes. No hay una lista fija de campos admitidos, y los campos nuevos o personalizados funcionan sin una configuración adicional. La inteligencia artificial aplicada utiliza estos datos cuando son relevantes; si un cliente potencial no tiene datos adicionales, la generación de correo electrónico funciona como antes.
 
-Los correos electrónicos también se pueden generar en el idioma del posible cliente, con saludos correctos, frases naturales y un tono comercial apropiado. Los idiomas admitidos son francés, alemán, español y más.
+Los correos electrónicos también se pueden generar en el idioma del posible cliente, con saludos correctos, frases naturales y tono comercial. Los idiomas admitidos son francés, alemán, español y más.
 
 ## Revisar y perfeccionar correos electrónicos generados
 
@@ -195,9 +206,9 @@ Cuando finalice la generación, la vista de detalles Flujo de trabajo saliente l
 Antes de que aparezca un borrador para su revisión, [!DNL Marketo Qualifier] lo comprueba con las directrices de calidad. Si no es suficiente, el borrador se reescribe utilizando comentarios específicos y se vuelve a comprobar. Las mismas directrices informan al primer borrador, por lo que la mayoría de los correos electrónicos se encuentran con ellos en el primer paso. Las comprobaciones garantizan que:
 
 * El cuerpo del correo electrónico contiene únicamente el mensaje para el cliente potencial, sin notas internas, razonamientos ni referencias de origen.
-* Solo aparece una convocatoria de reunión cuando el calendario está conectado en [Configuración del perfil](profile-settings.md), hay disponible un vínculo de reserva y el mensaje del punto de contacto solicita una convocatoria de reunión.
+* Solo aparece una convocatoria de reunión cuando el calendario está conectado en [Configuración de perfil](profile-settings.md#calendar-configuration) y el mensaje del punto de contacto solicita una convocatoria de reunión.
 * Las listas con viñetas tienen el formato correcto.
-* El correo electrónico evita patrones comunes que suenan IA, incluidos guiones largos, listas de tres que se usan para el ritmo, frases &quot;no solo X, sino Y&quot; y clichés sobreutilizados.
+* El correo electrónico evita patrones que suenan IA, incluidos guiones largos, listas de tres, frases &quot;no solo X, sino Y&quot; y clichés.
 
 Aún puede revisar, editar y aprobar cada correo electrónico antes de enviarlo. El razonamiento, las ediciones directas y la **[!UICONTROL generación con IA]** funcionan como antes.
 
@@ -210,7 +221,7 @@ Aún puede revisar, editar y aprobar cada correo electrónico antes de enviarlo.
 
 ### Lea el razonamiento de IA
 
-Para cada correo electrónico generado, **[!UICONTROL Reasoning]** explica cómo la IA creó ese mensaje, incluidas las señales, atributos y fuentes que dieron forma al contenido y a call to action. Revise esta información y valide la personalización antes de aprobarla.
+Para cada correo electrónico generado, **[!UICONTROL Reasoning]** explica cómo la IA creó ese mensaje, incluidas las señales, los atributos y las fuentes. Revise esta información y valide la personalización antes de aprobarla.
 
 ### Editar correos electrónicos directamente
 
@@ -241,8 +252,13 @@ Para cambios estructurales o de énfasis, use **[!UICONTROL Generar con IA]**. A
 
 La aprobación activa la cadencia de un cliente potencial. El sistema no envía correos electrónicos a un cliente potencial hasta que usted los aprueba e inscribe.
 
-1. En la lista de clientes potenciales de la izquierda, seleccione los clientes potenciales cuyos correos electrónicos ha revisado y que están listos para enviar.
+1. En **[!UICONTROL Revisar puntos de contacto]**, seleccione los posibles clientes cuyos correos electrónicos ha revisado y está listo para enviar.
+
+   Utilice casillas de verificación individuales o la casilla de verificación select-all. Compruebe el recuento seleccionado, anule la selección de cualquier posible cliente que no esté listo para aprobar o borre la selección y vuelva a empezar.
+
 1. Seleccione **[!UICONTROL Aprobar e inscribir clientes potenciales]** en la esquina inferior derecha.
+
+La selección de los posibles clientes no aprueba sus correos electrónicos ni envía mensajes de divulgación. Los requisitos de aprobación e idoneidad se aplican a las selecciones masivas como a los posibles clientes individuales.
 
 Los correos electrónicos aprobados se envían según los días seleccionados, la ventana de envío, la opción de horas activas y la configuración de zona horaria del flujo de trabajo saliente. Un punto de contacto con retraso cero envía inmediatamente; cada otro punto de contacto sigue su retraso configurado. Los posibles clientes no aprobados permanecen en **[!UICONTROL Listo para revisión]**.
 
@@ -254,18 +270,18 @@ Cada flujo de trabajo saliente tiene una configuración **[!UICONTROL Permission
 >
 >Compartir es permanente. Después de establecer un flujo de trabajo saliente en **[!UICONTROL Compartido con todos]**, no se puede volver a cambiar a **[!UICONTROL Privado]**.
 
-En un flujo de trabajo saliente compartido, los compañeros de equipo pueden inscribir a sus propios posibles clientes. Cada persona puede administrar o pausar solo los clientes potenciales en los que se ha inscrito, incluso cuando se utilizan acciones masivas. El propietario del flujo de trabajo saliente por sí solo puede editar la configuración del nivel de plan, como la ventana de envío y la zona horaria. Esta configuración es de solo lectura para compañeros de equipo. Para cambiar los puntos de contacto en un flujo de trabajo saliente en ejecución, debe duplicarlo y editar la copia.
+En un flujo de trabajo saliente compartido, los compañeros de equipo pueden inscribir a sus propios posibles clientes. Cada persona puede administrar o pausar solo los clientes potenciales en los que se ha inscrito, incluso cuando se utilizan acciones masivas. El propietario del flujo de trabajo saliente por sí solo puede editar la configuración del nivel de plan, como la ventana de envío y la zona horaria. Esta configuración es de solo lectura para otros usuarios. Para cambiar los puntos de contacto en un flujo de trabajo saliente en ejecución, debe duplicarlo y editar la copia.
 
-Cuando inscriba clientes potenciales en un flujo de trabajo saliente compartido, elija si el correo electrónico se envía como propietario del flujo de trabajo o como representante asignado de cada posible cliente.
+Cuando inscriba clientes potenciales en un flujo de trabajo saliente compartido, elija si el correo electrónico se envía como administrador de flujo de trabajo o como representante asignado de cada posible cliente.
 
 Utilice estos filtros para mantener centrados los flujos de trabajo salientes compartidos y los resultados:
 
-* En **[!UICONTROL clientes potenciales comprometidos]** y **[!UICONTROL Rendimiento]**, use **[!UICONTROL Inscrito por]** para filtrar los posibles clientes por la persona que los inscribió. El filtro toma como valor predeterminado los posibles clientes que ha inscrito.
+* En **[!UICONTROL clientes potenciales comprometidos]** y **[!UICONTROL Rendimiento]**, use **[!UICONTROL Inscrito por]** para filtrar los posibles clientes por el usuario que los inscribió. El filtro toma como valor predeterminado los posibles clientes que ha inscrito.
 * En la ficha **[!UICONTROL Examinar]**, use el filtro para compartir para seleccionar **[!UICONTROL Compartido por mí]**, **[!UICONTROL Compartido conmigo]**, **[!UICONTROL Privado]** o **[!UICONTROL Todos]**.
 
 ## Revisar y enviar respuestas de borrador de IA
 
-Cuando un cliente potencial responda a un correo electrónico de flujo de trabajo saliente, puede revisar, editar y enviar una respuesta de borrador de IA directamente desde la vista **[!UICONTROL Clientes potenciales comprometidos]** del flujo de trabajo sin cambiar a Tareas. Para saber cómo el borrador usa el contexto de conversación y qué mensajes necesitan una respuesta personal, consulte [Responder a un cliente potencial con una sugerencia del agente](tasks.md#reply-to-a-prospect-with-an-agent-suggestion).
+Cuando un cliente potencial responda a un correo electrónico de flujo de trabajo saliente, puede revisar, editar y enviar una respuesta de borrador de inteligencia artificial desde la vista **[!UICONTROL Clientes potenciales comprometidos]** del flujo de trabajo sin cambiar a Tareas. Para saber cómo el borrador usa el contexto de conversación y qué mensajes necesitan una respuesta personal, consulte [Responder a un cliente potencial con una sugerencia del agente](tasks.md#reply-to-a-prospect-with-an-agent-suggestion).
 
 1. Abra el flujo de trabajo saliente y seleccione **[!UICONTROL Clientes potenciales comprometidos]**.
 1. Seleccione la etiqueta **[!UICONTROL AI draft reply to review]** junto a un cliente potencial.
@@ -280,7 +296,7 @@ Cuando un cliente potencial responda a un correo electrónico de flujo de trabaj
 
 Para abrir la conversación completa por correo electrónico, selecciona **[!UICONTROL Ver hilo]**.
 
-Cada borrador muestra su estado: **[!UICONTROL Revisión pendiente]**, **[!UICONTROL Enviado]**, **[!UICONTROL Rechazado]** o **[!UICONTROL Cancelado]**. Solamente el propietario del posible cliente puede aprobar o rechazar un borrador. Si no se puede actuar sobre un borrador, los botones no están disponibles y un mensaje explica por qué.
+Cada borrador muestra su estado: **[!UICONTROL Revisión pendiente]**, **[!UICONTROL Enviado]**, **[!UICONTROL Rechazado]** o **[!UICONTROL Cancelado]**. Solamente el propietario asignado del cliente potencial puede aprobar o rechazar un borrador. Si no se puede actuar sobre un borrador, los botones no están disponibles y un mensaje explica por qué.
 
 ## Administración de respuestas fuera de la oficina
 
@@ -291,7 +307,7 @@ Cuando un cliente potencial responde con un mensaje fuera de la oficina, el fluj
 
 ### Solicitudes de exclusión en las respuestas
 
-Cuando un cliente potencial responde con una solicitud clara de dejar de recibir correos electrónicos, como &quot;por favor, deja de enviarme correos electrónicos&quot;, &quot;cancelar la suscripción&quot;, &quot;eliminarme de esta lista&quot; o &quot;quitarme de la lista&quot;, [!DNL Marketo Qualifier] marca automáticamente al cliente potencial como excluido. Este es el mismo estado y distintivo de **[!UICONTROL exclusión]** que al seleccionar el vínculo de exclusión, y no se envían más puntos de contacto. Cualquier actualización de estado de CRM configurada funciona igual que para un vínculo de no participación.
+Cuando un cliente potencial solicita dejar de recibir correo electrónico, [!DNL Marketo Qualifier] marca automáticamente al cliente potencial como excluido. Este estado es el mismo estado **[!UICONTROL exclusión]** y el mismo distintivo que al seleccionar el vínculo de exclusión, y no se envían más puntos de contacto. Cualquier actualización de estado de CRM configurada funciona igual que para un vínculo de no participación.
 
 Solo cuentan las solicitudes de borrado. Por ejemplo, &quot;no soy la persona adecuada&quot; o &quot;no ahora&quot; se gestiona como cualquier otra respuesta, no como una exclusión. No se necesita ninguna configuración; las exclusiones de respuesta funcionan junto con el vínculo de no participación configurado en [Configuración de administración](admin-settings.md#configure-global-email-opt-out).
 
@@ -313,13 +329,19 @@ La [Bandeja de salida de correo electrónico](email-outbox.md) enumera los mensa
 
 ## Reserva de reuniones
 
-Al conectar el calendario, Marketo Qualifier genera un vínculo de reserva personal que los posibles clientes pueden utilizar para programar el tiempo con usted.
+La página de reservas personales en [!DNL Adobe Marketo Qualifier] permite a los posibles clientes programar sus horas de apertura desde el calendario de Outlook o Google conectado. Los tiempos aparecen en el huso horario del posible cliente.
 
-* **Vínculos de reserva**: configure la conexión y disponibilidad del calendario en [Configuración del perfil](profile-settings.md). Añada el vínculo de reserva a su firma de correo electrónico para que aparezca en los correos electrónicos salientes.
-* **Colocación de cadencia**: Marketo Qualifier inserta el vínculo de reserva en los puntos relevantes de una cadencia. Puede cambiar su ubicación.
+* **Vínculos de reserva**: conecta tu calendario y establece tu disponibilidad en [Configuración del perfil](profile-settings.md#calendar-configuration). Marketo Qualifier crea el vínculo de reserva y lo añade a los correos electrónicos de flujo de trabajo de salida. No es necesario crear, pegar ni mantener una dirección URL de programación.
+* **Colocación de cadencia**: Marketo Qualifier inserta el vínculo de reserva en los puntos relevantes de una cadencia. Para colocarlo usted mismo, seleccione **[!UICONTROL Reserva de reuniones]** en el editor de correo electrónico e introduzca el texto del vínculo, o déjelo vacío para mostrar **[!UICONTROL Reservar una reunión]**.
 * **Pausa para reservas**: cuando un cliente potencial reserva una reunión, **[!UICONTROL Pausa para reservas de reuniones]** detiene más seguimientos. Consulte [Paso 4: Configurar los parámetros de flujo de trabajo de salida](#step-4-configure-outbound-workflow-settings).
 
-Rastrear resultados de reservas en la página [Rendimiento de salida](performance.md).
+Los clientes potenciales introducen sus datos en un breve formulario de reserva y eligen un tiempo disponible. Los detalles del formulario se guardan en el cliente potencial en Marketo Qualifier y se envían a [!DNL Marketo Engage]. Después de realizar la reserva, el cliente potencial recibe el correo electrónico de confirmación configurado en su perfil. Puede incluir un vínculo de reunión de Microsoft Teams en la confirmación.
+
+El vínculo de reserva funciona dondequiera que se comparta. Si un posible cliente reenvía su correo electrónico y un compañero hace la reserva a través del vínculo, la reunión se reserva con usted y se contabiliza para usted.
+
+Cada reserva se registra y se vincula al flujo de trabajo saliente y al representante que la respalda. La lista de reuniones reservadas reúne al posible cliente, la fecha y hora de la reunión y al representante. Rastrear **[!UICONTROL reuniones reservadas]** en la página [Rendimiento de salida](performance.md#meetings-booked).
+
+Las reuniones reservadas también se registran en la persona coincidente de Marketo Engage mediante [sincronización de actividades](integrations.md#configure-activity-sync-outbound-mapping).
 
 ## Prácticas recomendadas de flujo de trabajo saliente
 

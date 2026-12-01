@@ -21,9 +21,9 @@ level_v2:
 topic_v2:
   - id: bbbea26f-9621-49eb-9ab8-e06fb3bbce8c
     internal-label: Artificial intelligence
-source-git-commit: df256cf271296b82fab2ed10725a0d6bd165e05b
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '553'
+source-wordcount: '555'
 ht-degree: 17%
 ---
 
@@ -39,7 +39,7 @@ La aplicación forma parte de la familia de productos [!DNL Marketo], junto con 
 * **Cree listas de objetivos con [audiencia inteligente (Beta)](smart-audience.md)** describiendo las cuentas en lenguaje sencillo, agregando datos de CRM y señales de crecimiento, y revisando los posibles clientes puntuados para un flujo de trabajo saliente.
 * **Cree flujos de trabajo salientes impulsados por objetivos** en los que AI proponga una cadencia y redacte correos electrónicos personalizados para cada posible cliente.
 * **Proximidad del proceso en una cola** para llamadas telefónicas, LinkedIn InMails y revisiones de correo electrónico.
-* **Reserve reuniones automáticamente** conectando su calendario e insertando un enlace personal de reserva en su cadencia.
+* **Reservar reuniones automáticamente** conectando el calendario. El vínculo de reserva personal se agrega a los correos electrónicos de divulgación para usted.
 * **Informe al alcance de la IA con sus propios materiales** mediante la creación de un manual en el Centro de conocimientos.
 * **Haga preguntas en lenguaje natural** con el chat de IA, que usa sus datos de CRM, participación y centro de conocimiento.
 * **Rastree el rendimiento de las actividades de extensión** con informes de correo electrónico y de reserva de reuniones.

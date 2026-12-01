@@ -9,15 +9,22 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '821'
-ht-degree: 10%
+source-wordcount: '1069'
+ht-degree: 9%
 ---
-# Notas de la versión de [!DNL Adobe Marketo Qualifier]
+# [!DNL Adobe Marketo Qualifier] notas de la versión
 
 ## Versión de noviembre de 2026
 
+* Muestre los detalles del contacto vinculado de cada posible cliente en la lista de posibles clientes, filtre los posibles clientes por sus campos de contacto y cuenta y personalice los mensajes de correo electrónico con los tokens de contacto y cuenta. [Más información](prospects.md#show-contact-details-in-the-leads-list).
+* Seleccione los posibles clientes de forma masiva al agregarlos a un flujo de trabajo saliente o aprobar sus correos electrónicos. Pulse Mayús y haga clic para seleccionar un rango al añadir posibles clientes. [Más información](outbound-workflows.md#step-5-add-prospects-and-start-email-generation).
+* Las reuniones reservadas, los mensajes de correo electrónico de LinkedIn y las llamadas telefónicas de los flujos de trabajo salientes ahora aparecen como actividades en [!DNL Marketo Engage], por lo que los especialistas en marketing pueden utilizarlas en listas inteligentes, déclencheur e informes. [Más información](integrations.md#configure-activity-sync-outbound-mapping).
+* Describa las cuentas de audiencia inteligente (Beta) con sus propios campos de cuenta de CRM, incluidos los campos personalizados y los valores de lista de selección de su organización, como Industria. [Más información](smart-audience.md#describe-and-preview-accounts).
+* Busque miembros del equipo en la pestaña Correos electrónicos de Rendimiento de salida para encontrar rápidamente los resultados de correo electrónico de un representante. [Más información](performance.md#emails-tab).
+* Los clientes potenciales ahora reservan reuniones en su propia página de reservas en [!DNL Adobe Marketo Qualifier], con las horas de apertura del calendario de Outlook o Google mostradas en su huso horario. Su enlace de reserva se agrega a los correos electrónicos de divulgación para usted, cada reserva se cuenta, incluidas las reservas de correos electrónicos reenviados, y las reuniones reservadas se enumeran en un solo lugar. [Más información](outbound-workflows.md#meeting-booking).
+* Los campos CRM que se vinculan a otro registro, como Propietario, Creado por, Campaña y Cuenta principal, ahora muestran el nombre del registro en listas de clientes potenciales, en páginas de clientes potenciales y en la personalización de correo electrónico. Los administradores pueden hacer que los campos vinculados y los campos numéricos sean filtrables, de modo que los representantes puedan filtrar los posibles clientes por nombre, filtrar los contactos por los registros vinculados de su cuenta y filtrar por números como No. de Empleados. [Más información](prospects.md#filter-and-find-prospects).
 * Envíe posibles clientes de [!DNL Marketo Engage] a [!DNL Marketo Qualifier] agregando el paso de flujo **[!UICONTROL Enviar a Marketo Qualifier]** a cualquier déclencheur o lote de Smart Campaign, sin credenciales de webhook o API que configurar. Se recomiendan a su propietario los posibles clientes que coincidan con un flujo de trabajo saliente para que los revisen. [Más información](marketing-highlights-setup.md).
 * Describa a quién desea llegar en un lenguaje sencillo y conviértalo en filtros de contactos y posibles clientes de CRM, utilice todos los filtros de contactos y posibles clientes en los objetivos de flujo de trabajo saliente y obtenga una vista previa de los posibles clientes antes de guardar. [Más información](outbound-workflows.md#step-2-configure-targeting-filters).
 * Filtre los posibles clientes por varios valores a la vez en campos de texto como Título del trabajo y Correo electrónico, con hasta cinco valores por filtro. [Más información](prospects.md#filter-and-find-prospects).

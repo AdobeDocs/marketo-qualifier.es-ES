@@ -4,9 +4,9 @@ description: Aprenda a utilizar la audiencia inteligente (Beta) para crear lista
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 badgeBeta: label="Beta" type="Informative"
-source-git-commit: 633ca975d4fe58bdcc84caf633049ae1190b0f56
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '1313'
+source-wordcount: '1351'
 ht-degree: 0%
 ---
 
@@ -46,6 +46,9 @@ Su solicitud puede incluir estos criterios:
 | Propiedad | Sus cuentas o cuentas asignadas a un propietario con nombre |
 | En preparación | Cuentas con o sin oportunidad abierta, sujetas a los [límites de Salesforce](#current-scope-and-limits) |
 | Detalles de la cuenta | Nombre, sitio web o dominio y número de cuenta |
+| Campos de su cuenta de CRM | Campos personalizados y valores de la lista de selección de su organización, como los valores utilizados en el sector |
+
+Para Salesforce y Microsoft Dynamics 365, las descripciones de cuenta utilizan los campos de cuenta CRM propios de su organización, incluidos los campos personalizados. Utilice los valores de la lista de selección que utiliza su organización, incluso cuando difieran de los nombres comunes del sector.
 
 Otras solicitudes de ejemplo incluyen:
 
@@ -152,7 +155,6 @@ Añadir posibles clientes no reemplaza la revisión y aprobación por correo ele
 Durante la Beta, tenga en cuenta estos límites:
 
 * Pida una columna o una señal por solicitud.
-* La audiencia inteligente utiliza campos de cuenta de CRM estándar. No se admiten campos CRM personalizados.
 * No se admite el filtrado por los productos que posee una cuenta.
 * Para Salesforce, no está disponible la búsqueda de cuentas que tengan una oportunidad abierta. La búsqueda de cuentas sin oportunidades abiertas funciona con ambos CRM.
 * Para Salesforce, las solicitudes sobre contratación para una función específica, como representantes de ventas, no están disponibles.
