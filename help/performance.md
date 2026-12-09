@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '477'
+source-wordcount: '633'
 ht-degree: 0%
 ---
 
@@ -32,14 +32,16 @@ ht-degree: 0%
 
 Para hacer un seguimiento de la actividad y los resultados salientes en tu equipo, selecciona **[!UICONTROL Rendimiento de salida]** en el panel de navegación izquierdo. El tablero tiene dos vistas: **[!UICONTROL Rendimiento de la organización]** y **[!UICONTROL Rendimiento de la campaña]**.
 
-![Rendimiento de salida](assets/outbound-performance.png){width="800" zoomable="yes"}
+![Página de aterrizaje de rendimiento saliente que muestra la ficha Información general filtrada a los resultados del usuario actual](assets/outbound-performance-default.png){width="800" zoomable="yes"}
 
 ## Filtro y período de tiempo
 
 Estos controles se aplican a todas las vistas y pestañas:
 
 * **[!UICONTROL Filtros]**: Para reducir el tablero por miembro del equipo y campaña, seleccione **[!UICONTROL Filtros]**.
-* **[!UICONTROL Período de tiempo]**: seleccione una ventana de informes de 7, 15, 30, 60, 90, 180 o 365 días.
+* **[!UICONTROL Período de tiempo]**: Select tiene una ventana de informes de 7, 15, 30, 60, 90, 180 o 365 días.
+
+La pestaña **[!UICONTROL Rendimiento de la organización]** > **[!UICONTROL Información general]** se abre con sus propios resultados, y tiene **[!UICONTROL Filtrar por miembro del equipo]** establecido en usted. Este valor predeterminado se aplica a todos los usuarios, incluidos los administradores. Para ver los resultados de toda la organización, abra el filtro de miembros del equipo y seleccione **[!UICONTROL Borrar todo]**.
 
 ## Rendimiento de organización
 
@@ -48,6 +50,12 @@ Estos controles se aplican a todas las vistas y pestañas:
 ### Pestaña Información general
 
 La pestaña **[!UICONTROL Información general]** resume los resultados salientes. Haga clic en cualquiera de los cuadros para mostrar el gráfico con esa información.
+
+Todos los mosaicos y el gráfico de **[!UICONTROL Tendencia del rendimiento]** siguen el filtro de miembros del equipo y el período de tiempo seleccionado. Para el mismo filtro y período, **[!UICONTROL los posibles clientes activos]** y **[!UICONTROL las reuniones reservadas]** coinciden con la [pestaña Información general de la página Flujos de trabajo salientes](outbound-workflows.md#review-the-outbound-workflows-overview). Las reuniones reservadas cuentan las reservas realizadas durante el período seleccionado.
+
+Para ver los posibles clientes activos y las reuniones reservadas juntos, seleccione **[!UICONTROL Canalización]**.
+
+![Información general con la canalización seleccionada, que muestra los posibles clientes activos, las reuniones reservadas y la tendencia del rendimiento](assets/outbound-performance-overview-pipeline.png){width="800" zoomable="yes"}
 
 * **Mosaicos**: Canalización, participación por correo electrónico y actividad manual, cada uno con un cambio de tendencia con respecto al período anterior.
 * **Gráfico de tendencias de rendimiento**: Rendimiento saliente durante el período de tiempo seleccionado.
@@ -78,7 +86,7 @@ La ficha **[!UICONTROL Tareas]** informa sobre la divulgación manual:
 
 * **Mosaicos KPI**: clientes potenciales activos, tasa de apertura, tasa de clics, tasa de respuesta y reuniones reservadas. El sistema muestra la tasa de apertura y clics de forma predeterminada, de modo que el rendimiento sea comparable entre campañas de distintos volúmenes. Para ver los recuentos sin procesar, seleccione la opción.
 * **Gráfico de tendencias de métricas de campaña**: KPI de campaña durante el período de tiempo seleccionado.
-* Tabla **[!UICONTROL Campañas]**: correo electrónico, reunión, llamada y actividad de mensaje de LinkedIn para cada campaña. Para ver los detalles de nivel representativo de una campaña, expanda su fila.
+* Tabla **[!UICONTROL Campañas]**: correo electrónico, reunión, llamada y actividad de mensaje de LinkedIn para cada campaña. Para ordenar todas las campañas en orden ascendente o descendente, seleccione cualquier encabezado de columna. La ordenación abarca todas las campañas, no solo las que se están viendo en ese momento. Para ver los detalles de nivel representativo de una campaña, expanda su fila. Las filas representativas expandidas permanecen agrupadas en su campaña al ordenar.
 
 ## Reuniones planificadas
 

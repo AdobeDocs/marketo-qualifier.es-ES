@@ -19,19 +19,19 @@ level_v2:
 topic_v2:
   - id: b5520579-b31f-4df7-9281-f0d9f91e2edc
     internal-label: Customer engagement
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1225'
+source-wordcount: '1236'
 ht-degree: 0%
 ---
 
 # Tareas
 
-Use **[!UICONTROL Tareas]** para completar las acciones generadas por los flujos de trabajo salientes. Seleccione una tarea, tome medidas, márquela como completada y continúe a la siguiente tarea sin abandonar la página.
+Use **[!UICONTROL Tareas]** para completar las acciones generadas por los flujos de trabajo salientes. Select una tarea, realizar una acción, marcar la tarea como completada y continuar con la siguiente tarea sin salir de la página.
 
 En el panel de navegación izquierdo, vaya a **[!UICONTROL Actividades]** > **[!UICONTROL Tareas]**.
 
-![Panel de tareas](assets/tasks.png)
+![Página de aterrizaje de tareas con la cola de tareas manuales y la tarea de revisión de correo electrónico seleccionada](assets/tasks-default.png){width="800" zoomable="yes"}
 
 ## Vistas de tareas
 

@@ -21,10 +21,10 @@ level_v2:
 topic_v2:
   - id: bbbea26f-9621-49eb-9ab8-e06fb3bbce8c
     internal-label: Artificial intelligence
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 17%
+source-wordcount: '577'
+ht-degree: 16%
 ---
 
 # [!DNL Adobe Marketo Qualifier]
@@ -44,9 +44,13 @@ La aplicación forma parte de la familia de productos [!DNL Marketo], junto con 
 * **Haga preguntas en lenguaje natural** con el chat de IA, que usa sus datos de CRM, participación y centro de conocimiento.
 * **Rastree el rendimiento de las actividades de extensión** con informes de correo electrónico y de reserva de reuniones.
 
->[!VIDEO](https://video.tv.adobe.com/v/3505352?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/3505339)
 
 ## Uso de la página principal
+
+Para abrir el punto de inicio diario, selecciona **[!UICONTROL Inicio]** en el panel de navegación izquierdo.
+
+![Página de inicio con chat de IA, próximas tareas y recomendaciones de agentes](assets/home-default.png){width="800" zoomable="yes"}
 
 La página de inicio es un punto de partida para realizar su trabajo diario. La guía de la primera vez y las indicaciones de inicio le ayudarán a abrir **[!UICONTROL chat de IA]** y a hacer una pregunta. Los vínculos rápidos le llevan directamente a **[!UICONTROL clientes potenciales]**, **[!UICONTROL flujos de trabajo salientes]** y **[!UICONTROL tareas]**.
 
@@ -56,7 +60,7 @@ La página de inicio también muestra las próximas tareas y los flujos de traba
 
 ::::landing-cards-container
 :::card
-![icono](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=es)
+![icono](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
 
 Introducción
 
@@ -66,7 +70,7 @@ Complete la configuración de administrador única para grupos de usuarios y una
 :::
 
 :::card
-![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=es)
+![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 Clientes potenciales
 
@@ -76,7 +80,7 @@ Genere, filtre y revise su lista de clientes potenciales.
 :::
 
 :::card
-![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=es)
+![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 Cuentas
 
@@ -86,7 +90,7 @@ Priorice el alcance con los datos de participación y canalización a nivel de c
 :::
 
 :::card
-![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=es)
+![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 Audiencia inteligente (Beta)
 
@@ -96,7 +100,7 @@ Cree y priorice listas de cuenta y posibles clientes y, a continuación, añada 
 :::
 
 :::card
-![icono](https://cdn.experienceleague.adobe.com/icons/code-branch.svg?lang=es)
+![icono](https://cdn.experienceleague.adobe.com/icons/code-branch.svg)
 
 Flujos de trabajo salientes
 
@@ -106,7 +110,7 @@ Cree cadencias dirigidas por objetivos con correos electrónicos personalizados 
 :::
 
 :::card
-![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=es)
+![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 Tareas
 
@@ -116,7 +120,7 @@ Procesar llamadas telefónicas, LinkedIn InMail y tareas de revisión de correo 
 :::
 
 :::card
-![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=es)
+![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 Desempeño
 
@@ -126,7 +130,7 @@ Revisar el rendimiento de correo electrónico y reserva de reuniones.
 :::
 
 :::card
-![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=es)
+![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 Centro de información
 
@@ -136,7 +140,7 @@ Cree un manual que apoye el alcance y la asistencia de la IA en sus materiales.
 :::
 
 :::card
-![icono](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=es)
+![icono](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
 
 Integraciones
 
@@ -146,7 +150,7 @@ Conecte Salesforce o Microsoft Dynamics 365 y asigne los campos.
 :::
 
 :::card
-![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=es)
+![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 Configuración del complemento CRM
 
@@ -156,7 +160,7 @@ Instale el complemento CRM y configure las acciones de Salesforce para flujos de
 :::
 
 :::card
-![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=es)
+![icono](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 Configuración de perfil
 
@@ -166,7 +170,7 @@ Configure la disponibilidad del correo electrónico, la firma y el calendario.
 :::
 
 :::card
-![icono](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=es)
+![icono](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
 
 Chat de IA
 
