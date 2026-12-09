@@ -1,5 +1,5 @@
 ---
-title: Notas de la versión de [!DNL Adobe Marketo Qualifier]
+title: '[!DNL Adobe Marketo Qualifier] notas de la versión'
 description: Descubra las novedades de [!DNL Adobe Marketo Qualifier].
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
@@ -9,17 +9,24 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: 1b13b182b776816186d45362d06076d94d69eb68
 workflow-type: tm+mt
-source-wordcount: '1069'
-ht-degree: 9%
+source-wordcount: '1185'
+ht-degree: 8%
 ---
-# [!DNL Adobe Marketo Qualifier] notas de la versión
+# Notas de la versión de [!DNL Adobe Marketo Qualifier]
+
+## Próxima versión
+
+La fecha de publicación de estas actualizaciones está por determinar.
+
+* Revise los borradores en la página Revisar puntos de contacto rediseñada. Vea qué clientes potenciales superaron todas las comprobaciones, se marcaron para su revisión o no se pudieron generar y compare las puntuaciones en cinco comprobaciones de calidad. Use comentarios específicos para corregir borradores, omitir la revisión cuando un borrador sea adecuado como escrito o volver a escribir borradores para los posibles clientes seleccionados. [Más información](outbound-workflows.md#review-and-refine-generated-emails).
+* Las pestañas Información general de Flujos de trabajo salientes y Rendimiento saliente se abren con sus propios resultados y muestran los mismos números de clientes potenciales activos y reuniones reservadas para el mismo filtro y periodo de tiempo. Borre el filtro para ver toda la organización. Ordene la tabla Campañas en Rendimiento de salida por cualquier columna. [Más información](performance.md#overview-tab).
 
 ## Versión de noviembre de 2026
 
 * Muestre los detalles del contacto vinculado de cada posible cliente en la lista de posibles clientes, filtre los posibles clientes por sus campos de contacto y cuenta y personalice los mensajes de correo electrónico con los tokens de contacto y cuenta. [Más información](prospects.md#show-contact-details-in-the-leads-list).
-* Seleccione los posibles clientes de forma masiva al agregarlos a un flujo de trabajo saliente o aprobar sus correos electrónicos. Pulse Mayús y haga clic para seleccionar un rango al añadir posibles clientes. [Más información](outbound-workflows.md#step-5-add-prospects-and-start-email-generation).
+* Los prospectos de Select se generan de forma masiva al agregarlos a un flujo de trabajo saliente o aprobar sus correos electrónicos. Pulse Mayús y haga clic para seleccionar un rango al añadir posibles clientes. [Más información](outbound-workflows.md#step-5-add-prospects-and-start-email-generation).
 * Las reuniones reservadas, los mensajes de correo electrónico de LinkedIn y las llamadas telefónicas de los flujos de trabajo salientes ahora aparecen como actividades en [!DNL Marketo Engage], por lo que los especialistas en marketing pueden utilizarlas en listas inteligentes, déclencheur e informes. [Más información](integrations.md#configure-activity-sync-outbound-mapping).
 * Describa las cuentas de audiencia inteligente (Beta) con sus propios campos de cuenta de CRM, incluidos los campos personalizados y los valores de lista de selección de su organización, como Industria. [Más información](smart-audience.md#describe-and-preview-accounts).
 * Busque miembros del equipo en la pestaña Correos electrónicos de Rendimiento de salida para encontrar rápidamente los resultados de correo electrónico de un representante. [Más información](performance.md#emails-tab).

@@ -26,15 +26,19 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1540'
+source-wordcount: '1565'
 ht-degree: 0%
 ---
 
 # Configuración de administración
 
 Use **[!UICONTROL Configuración de administración]** para configurar integraciones de CRM, administrar el Centro de conocimiento y configurar la exclusión de correo electrónico.
+
+Para abrir la página de administración, seleccione **[!UICONTROL Administración]** > **[!UICONTROL Configuración de administración]** en el panel de navegación izquierdo.
+
+![Página de aterrizaje de configuración de administración que muestra la asignación de campos y Salesforce CRM conectado](assets/admin-settings-default.png){width="800" zoomable="yes"}
 
 [!DNL Adobe Marketo Qualifier] Se conecta a Salesforce o Microsoft Dynamics 365. La conexión proporciona a Account Qualification Agent (AQA) una vista coherente de los posibles clientes, las cuentas, los contactos, las actividades y los propietarios. Marketo Qualifier también puede escribir actividades de divulgación y estados de exclusión en CRM y sincronizar las actividades de divulgación con Marketo.
 
@@ -77,9 +81,9 @@ Marketo Qualifier lee usuarios, contactos, asignaciones de propietarios, posible
 
 Una vez conectado el CRM, seleccione **[!UICONTROL Administrar]** para la conexión y abra **[!UICONTROL Asignación entrante]**. La asignación de entrada controla qué campos CRM extrae Marketo Qualifier en la aplicación.
 
-1. Seleccione **[!UICONTROL Agregar sección]**.
+1. Select **[!UICONTROL Agregar sección]**.
 1. Introduzca un nombre de sección y una descripción.
-1. Seleccione un tipo de entidad. El sistema selecciona **[!UICONTROL Prospects]** de forma predeterminada. También están disponibles **[!UICONTROL Contactos]**, **[!UICONTROL Cuentas]** y **[!UICONTROL Oportunidades]**.
+1. Select es un tipo de entidad. El sistema selecciona **[!UICONTROL Prospects]** de forma predeterminada. También están disponibles **[!UICONTROL Contactos]**, **[!UICONTROL Cuentas]** y **[!UICONTROL Oportunidades]**.
 1. Para importar campos de CRM, seleccione los campos.
 
    Cada fila de campo muestra su **[!UICONTROL nombre para mostrar]**, **[!UICONTROL nombre de campo]** y **[!UICONTROL tipo de datos]**.
@@ -136,7 +140,7 @@ Solo se escriben valores compatibles con CRM, un campo con error no bloquea los 
 Para configurar las reglas de sincronización de CRM:
 
 1. En el panel de navegación izquierdo, expanda **[!UICONTROL Administración]** y seleccione **[!UICONTROL Configuración de administración]** > **[!UICONTROL Conexiones CRM]**.
-1. Seleccione **[!UICONTROL Administrar]** para el CRM conectado, luego seleccione **[!UICONTROL Reglas de sincronización]**.
+1. Select **[!UICONTROL Administrar]** para el CRM conectado, luego selecciona **[!UICONTROL Reglas de sincronización]**.
 1. Elija la entidad y los campos de CRM de destino, asígnelos al flujo de trabajo momentos antes y active la opción.
 
 Con las reglas de sincronización de CRM configuradas, los equipos de ventas ven un estado preciso y actualizado para los posibles clientes, contactos, cuentas y oportunidades, lo que reduce el retraso de datos y el trabajo manual.
@@ -150,7 +154,7 @@ El **[!UICONTROL Centro de conocimientos]** proporciona a Account Qualification 
 1. En el panel de navegación izquierdo, expanda **[!UICONTROL Administración]**, seleccione **[!UICONTROL Configuración de administración]** y seleccione **[!UICONTROL Centro de conocimiento]**.
 1. Establezca **[!UICONTROL Nombre de la compañía]** y **[!UICONTROL Dirección URL de la compañía]** que Marketo Qualifier usa para investigar su compañía y redactar correos electrónicos.
 1. Cargar reproducciones de ventas, perfiles de cliente (ICP) ideales, guías de posicionamiento y otros materiales de promoción de ventas en formato PDF, PPTX o DOCX.
-1. Seleccione **[!UICONTROL Generar libro de estrategias]**.
+1. Select **[!UICONTROL Build Playbook]**.
 
 La página muestra el estado del último manual creado y proporciona la siguiente acción después de cargar contenido. Para recuperar el estado más reciente después de una compilación, seleccione **[!UICONTROL Actualizar]**.
 
@@ -170,7 +174,7 @@ En ambos casos, el contenido generado refleja la mensajería en su manual en lug
 ## Configuración de la exclusión de correo electrónico global
 
 1. En el panel de navegación izquierdo, expanda **[!UICONTROL Administración]** y seleccione **[!UICONTROL Configuración de administración]**.
-1. Seleccione **[!UICONTROL Configuración de correo electrónico]** en **[!UICONTROL Cumplimiento]**.
+1. **[!UICONTROL Configuración de correo electrónico]** de Select en **[!UICONTROL Cumplimiento]**.
 1. Para anexar un pie de página de cancelación de suscripción a correos electrónicos salientes, activa **[!UICONTROL Incluir vínculo de no participación en cada correo electrónico]**.
 1. En **[!UICONTROL Plantilla de mensaje de exclusión]**, escriba el texto del pie de página. Incluya el token `{opt_out_link}` donde aparece el vínculo para cancelar la suscripción.
 

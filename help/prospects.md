@@ -26,7 +26,7 @@ level_v2:
 topic_v2:
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
 source-wordcount: '1339'
 ht-degree: 0%
@@ -36,9 +36,9 @@ ht-degree: 0%
 
 Para ver los posibles clientes y contactos a los que puede acceder, seleccione **[!UICONTROL Clientes potenciales]** en el panel de navegación izquierdo. Utilice la lista para revisar el estado y la actividad más reciente de cada posible cliente.
 
-Los campos de CRM que se vinculan a registros como Propietario, Creado por, Campaña o Cuenta principal muestran el nombre del registro vinculado.
+![Página de aterrizaje de clientes potenciales con la pestaña Posibles clientes, los filtros y la tabla de clientes potenciales](assets/prospects-default.png){width="800" zoomable="yes"}
 
-![Tabla de clientes potenciales que muestra el estado del posible cliente y la última actividad para la administración de clientes potenciales](./assets/prospects.png){width="800" zoomable="yes"}
+Los campos de CRM que se vinculan a registros como Propietario, Creado por, Campaña o Cuenta principal muestran el nombre del registro vinculado.
 
 * **[!UICONTROL Posibles clientes]** posibles clientes se le han asignado en el CRM conectado, incluidos los detalles de cada contacto vinculado del posible cliente cuando esté disponible.
 * **[!UICONTROL Contactos]** Contactos asignados a usted en el CRM conectado, incluida su cuenta asociada. Los datos de contacto también incluyen el nombre del propietario. Estos detalles están disponibles para Salesforce y Microsoft Dynamics 365.
@@ -81,7 +81,7 @@ Para agregar clientes potenciales que no provienen de su CRM:
 
    ![Lista de personas](assets/prospects-people-list.png){width="800" zoomable="yes"}
 
-1. Seleccione **[!UICONTROL + Agregar personas]**, luego seleccione **[!UICONTROL Importar CSV]** o **[!UICONTROL Agregar persona]**.
+1. Select **[!UICONTROL + Agregar personas]** y después seleccione **[!UICONTROL Importar CSV]** o **[!UICONTROL Agregar persona]**.
 
    * Para una importación de CSV, cargue un CSV en formato `firstname,email`.
      El nombre y el correo electrónico son obligatorios. El apellido es opcional. La plantilla CSV no incluye la columna ID de posible cliente de CRM, pero puede agregar la columna y sus valores al archivo antes de la importación. Si la importación falla, revise el mensaje de error de los campos o valores para corregirlos y, a continuación, cargue el archivo de nuevo.
@@ -121,7 +121,7 @@ Revise y dé prioridad a los posibles clientes enviados desde [!DNL Marketo Enga
 
 Para filtrar posibles clientes por Aspectos destacados de marketing:
 
-1. Seleccione **[!UICONTROL Filtro]**.
+1. Select **[!UICONTROL Filter]**.
 1. Agregue un filtro de Elementos destacados de marketing y establezca el tipo de actividad, la campaña u otros atributos para que se centren en la participación que importa.
 
 Cada posible cliente muestra su última actividad [!DNL Marketo] junto con el historial reciente. La actividad puede mostrar cómo llegó un posible cliente, por ejemplo **[!UICONTROL Se agregó desde la campaña por lotes]**.

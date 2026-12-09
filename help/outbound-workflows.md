@@ -21,15 +21,19 @@ topic_v2:
     internal-label: Artificial intelligence
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '3496'
+source-wordcount: '4244'
 ht-degree: 0%
 ---
 
 # Flujos de trabajo salientes
 
 Un flujo de trabajo saliente es una cadencia de alcance orientada a objetivos. El objetivo y los criterios de segmentación se definen. A continuación, IA propone una cadencia multitáctil y escribe contenido de correo electrónico personalizado para cada cliente potencial. Antes de activar la cadencia, revise y apruebe cada correo electrónico.
+
+Para examinar sus flujos de trabajo, seleccione **[!UICONTROL Flujos de trabajo salientes]** en el panel de navegación izquierdo.
+
+![Página de aterrizaje de flujos de trabajo salientes con la pestaña Examinar y la tabla de flujo de trabajo](assets/outbound-workflows-default.png){width="800" zoomable="yes"}
 
 Un flujo de trabajo saliente conecta cuatro elementos:
 
@@ -50,7 +54,8 @@ La API utiliza el objetivo para sugerir filtros de direccionamiento, diseñar la
 | **Mensaje de Touchpoint** | Instrucciones que sigue la IA al generar una línea de asunto y un cuerpo de correo electrónico para un cliente potencial, incluidos el tono, la longitud, el enfoque y el call to action. |
 | **Cadencia** | La secuencia completa de puntos de contacto: cuántos, en qué orden y en qué días. |
 | **Filtro de segmentación** | Condición que limita el flujo de trabajo saliente a un subconjunto de clientes potenciales. |
-| **Borrador** | Un correo electrónico generado que está listo para revisarse, pero aún no se ha aprobado. |
+| **Borrador** | Un correo electrónico generado que aún no se ha aprobado. Cada borrador muestra si ha pasado todas las comprobaciones de calidad o si necesita ediciones. |
+| **Comprobaciones de calidad** | Comprueba que los borradores generados por puntuación se corresponden con las instrucciones, la calidad de escritura y el formato antes de la aprobación. |
 | **Razonamiento** | La explicación de la IA de cómo escribió un correo electrónico determinado, incluidas las señales y las fuentes de datos que utilizó. |
 | **Inscripción** | Aprobación de los borradores de un cliente potencial, que activa la cadencia y pone en cola los correos electrónicos que se enviarán durante la ventana de envío del flujo de trabajo saliente. |
 
@@ -71,7 +76,7 @@ El objetivo define el resultado deseado y guía la segmentación, la cadencia y 
 
 1. Para escribir tu propia meta, selecciona **[!UICONTROL Comenzar desde cero]**, o para usar una plantilla guardada, selecciona **[!UICONTROL Comenzar desde la plantilla]**.
 
-1. Seleccione una de las **[!UICONTROL metas recomendadas]** que coincida con su compañía. Cada recomendación incluye una breve explicación de por qué encaja. Para rellenar el objetivo, seleccione una recomendación. Para examinar el conjunto completo de recomendaciones, selecciona **[!UICONTROL Ver todas]** o ingresa tu propio objetivo. También puedes elegir de la lista **[!UICONTROL Metas populares]**.
+1. Select es uno de los **[!UICONTROL objetivos recomendados]** que coinciden con su compañía. Cada recomendación incluye una breve explicación de por qué encaja. Para rellenar el objetivo, seleccione una recomendación. Para examinar el conjunto completo de recomendaciones, selecciona **[!UICONTROL Ver todas]** o ingresa tu propio objetivo. También puedes elegir de la lista **[!UICONTROL Metas populares]**.
 1. Continúe con el direccionamiento.
 
 Indique un resultado específico en la meta. Por ejemplo, escriba `Book a 15-minute discovery call with marketing leaders evaluating campaign automation` en lugar de `Promote campaign automation`.
@@ -89,7 +94,7 @@ El generador de filtros usa la misma experiencia que [Filtros de resaltados de m
 1. Revise los filtros generados a partir de la descripción o seleccione un filtro para añadir una condición manualmente.
 1. Elija el operador e introduzca o seleccione los valores para cada condición.
 1. Añada, edite o borre condiciones para restringir la audiencia.
-1. Seleccione **[!UICONTROL Previsualizar posibles clientes]** o **[!UICONTROL Previsualizar contactos]** para ver qué posibles clientes coinciden.
+1. Select **[!UICONTROL Previsualizar posibles clientes]** o **[!UICONTROL Previsualizar contactos]** para ver qué posibles clientes coinciden.
 1. Revise la vista previa y ajuste los filtros si es necesario antes de continuar a los puntos de contacto.
 
 Los objetivos pueden utilizar el tipo de actividad, la puntuación, la clasificación y otros atributos disponibles. Combine criterios con [!DNL AND] o [!DNL OR] y use operadores como igual a, contiene, mayor que, menor que y entre.
@@ -161,12 +166,12 @@ La sección **[!UICONTROL Configuración]** controla cómo se ejecuta el flujo d
 1. Revise **[!UICONTROL nombre de flujo de trabajo saliente]** y cámbielo si es necesario.
 1. En **[!UICONTROL Máximo de clientes potenciales por flujo de trabajo saliente]**, confirme el número máximo de clientes potenciales que el flujo de trabajo saliente puede administrar a la vez.
 1. Establece la ventana de **[!UICONTROL envío]** para las horas en las que se permite enviar correos electrónicos salientes.
-1. Seleccione los días de la semana en los que se pueden enviar correos electrónicos. Para evitar envíos de fin de semana, selecciona solo los días de la semana en lugar de usar una configuración **[!UICONTROL Omitir fines de semana]** por separado.
+1. Select especifica los días de la semana en los que se pueden enviar correos electrónicos. Para evitar envíos de fin de semana, selecciona solo los días de la semana en lugar de usar una configuración **[!UICONTROL Omitir fines de semana]** por separado.
 1. Elija si desea enviar durante las horas más activas de cada posible cliente.
 1. Para detener automáticamente los puntos de contacto de seguimiento una vez que el posible cliente reserve una reunión, active **[!UICONTROL Pausa para reserva de reuniones]**.
 1. Elija si desea utilizar la zona horaria de cada posible cliente o la del flujo de trabajo saliente **[!UICONTROL Time zone]** para el tiempo de envío. Si utiliza la zona horaria del flujo de trabajo saliente, confirme que coincide con la audiencia.
 1. En **[!UICONTROL Permisos]**, mantenga **[!UICONTROL Privado]** (predeterminado) o seleccione **[!UICONTROL Compartido con todos]**. Para obtener más información, consulte [Compartir un flujo de trabajo saliente](#share-an-outbound-workflow).
-1. Seleccione **[!UICONTROL Guardar y agregar clientes potenciales]** para abrir la vista de selección de clientes potenciales.
+1. Select **[!UICONTROL Guarde y agregue clientes potenciales]** para abrir la vista de selección de clientes potenciales.
 
 Para revertir la ventana de envío, zona horaria, días, reglas de seguimiento y de Fuera de la oficina, visibilidad y cadencia de sugerencias a sus valores predeterminados, active **[!UICONTROL Restablecer a la configuración predeterminada]**. El nombre del flujo de trabajo saliente se deja sin cambiar.
 
@@ -183,7 +188,7 @@ También puede agregar posibles clientes a un flujo de trabajo saliente existent
    Las filas suelen incluir el nombre del cliente potencial, la cuenta, el correo electrónico, el puesto, el estado de participación y el estado del cliente potencial.
 
 1. Ajuste los filtros aquí si necesita expandir o reducir la lista.
-1. Seleccione los clientes potenciales mediante las casillas de verificación.
+1. Clientes potenciales de Select que utilizan las casillas de verificación.
 
    Utilice la casilla de verificación select-all para seleccionar prospectos de forma masiva. Para seleccionar un rango, seleccione un cliente potencial, mantenga pulsada la tecla Mayús y seleccione otro para incluir los clientes potenciales aptos entre ellos en el orden de lista actual.
 
@@ -191,7 +196,9 @@ También puede agregar posibles clientes a un flujo de trabajo saliente existent
 
 1. Para iniciar la generación de correo electrónico por cliente potencial, seleccione **[!UICONTROL Siguiente: revisar los puntos de contacto]**.
 
-AI genera un correo electrónico personalizado para cada cliente potencial y punto de contacto de correo electrónico seleccionados. Los puntos de contacto de Phone y LinkedIn In InMail siguen siendo pasos programados. Para continuar trabajando durante la generación, seleccione **[!UICONTROL Notificar cuando esté listo]**.
+AI genera un correo electrónico personalizado para cada cliente potencial y punto de contacto de correo electrónico seleccionados. Los puntos de contacto de Phone y LinkedIn In InMail siguen siendo pasos programados.
+
+La página **[!UICONTROL Revisar puntos de contacto]** muestra el progreso a medida que los borradores se escriben, verifican y puntúan. El **[!UICONTROL resumen de generación]** muestra cuántos borradores de posibles clientes están listos mientras el resto se sigue escribiendo. El gráfico se rellena cuando terminan las comprobaciones y la página se actualiza automáticamente sin necesidad de actualizar. Para continuar trabajando durante la generación, seleccione **[!UICONTROL Notificar cuando esté listo]**.
 
 Para cada cliente potencial, la IA combina el mensaje del punto de contacto con los datos de la persona y la cuenta, el historial de participación y las noticias recientes para producir una línea de asunto y un cuerpo.
 
@@ -201,23 +208,63 @@ Los correos electrónicos también se pueden generar en el idioma del posible cl
 
 ## Revisar y perfeccionar correos electrónicos generados
 
-Cuando finalice la generación, la vista de detalles Flujo de trabajo saliente le pedirá que revise los borradores. [!DNL Marketo Qualifier] no envía correo electrónico hasta que usted lo aprueba.
+La página **[!UICONTROL Revisar puntos de contacto]** le ayuda a encontrar borradores que requieren atención antes de aprobar el alcance. [!DNL Marketo Qualifier] comprueba los borradores generados y reescribe automáticamente un borrador que pasa por alto una comprobación de calidad. A continuación, lo vuelve a comprobar. Si todavía no recibe un cheque, se marca al posible cliente para su revisión. Los clientes potenciales marcados no pueden aprobarse y sus correos electrónicos no se enviarán hasta que corrija los borradores o [omita la revisión](#skip-review-for-a-flagged-prospect).
 
-Antes de que aparezca un borrador para su revisión, [!DNL Marketo Qualifier] lo comprueba con las directrices de calidad. Si no es suficiente, el borrador se reescribe utilizando comentarios específicos y se vuelve a comprobar. Las mismas directrices informan al primer borrador, por lo que la mayoría de los correos electrónicos se encuentran con ellos en el primer paso. Las comprobaciones garantizan que:
+1. Para abrir **[!UICONTROL Revisar puntos de contacto]** desde la vista de detalles del flujo de trabajo saliente, seleccione **[!UICONTROL Revisar borradores]** en el banner.
+1. Revise **[!UICONTROL Resumen de generación]**. Muestra el porcentaje y el número de posibles clientes cuyos borradores pasaron cada comprobación, con los posibles clientes agrupados por preparación.
 
-* El cuerpo del correo electrónico contiene únicamente el mensaje para el cliente potencial, sin notas internas, razonamientos ni referencias de origen.
-* Solo aparece una convocatoria de reunión cuando el calendario está conectado en [Configuración de perfil](profile-settings.md#calendar-configuration) y el mensaje del punto de contacto solicita una convocatoria de reunión.
-* Las listas con viñetas tienen el formato correcto.
-* El correo electrónico evita patrones que suenan IA, incluidos guiones largos, listas de tres, frases &quot;no solo X, sino Y&quot; y clichés.
+   ![Resumen de generación con grupos de preparación para borradores y puntuaciones en cinco comprobaciones de calidad](assets/review-touchpoints-quality-checks.png){width="800" zoomable="yes"}
 
-Aún puede revisar, editar y aprobar cada correo electrónico antes de enviarlo. El razonamiento, las ediciones directas y la **[!UICONTROL generación con IA]** funcionan como antes.
+1. Para enfocar la lista de clientes potenciales, seleccione un grupo:
 
-1. En la vista de detalles del flujo de trabajo saliente, seleccione **[!UICONTROL Revisar borradores]** en el banner.
-1. El paso **[!UICONTROL Revisar puntos de contacto]** tiene dos pestañas:
-   * **[!UICONTROL Listo para revisión]**: correos electrónicos que se terminaron de generar.
-   * **[!UICONTROL Generando]**: correos electrónicos que se siguen escribiendo.
-1. Para cargar los puntos de contacto de un cliente potencial a la derecha, seleccione el nombre del cliente potencial en la lista de la izquierda.
-1. Para expandir un punto de contacto y leer la línea de asunto y el cuerpo completos, use sus comillas angulares (**>**).
+   * **[!UICONTROL Pasó todas las comprobaciones]**: cada borrador pasó todas las comprobaciones de calidad.
+   * **[!UICONTROL Marcado para revisión]**: al menos un borrador tiene una comprobación que revisar y corregir antes de enviarlo.
+   * **[!UICONTROL No generado]**: no se pudieron escribir los borradores. Para saber por qué, seleccione el cliente potencial.
+
+1. Para cargar los puntos de contacto de un cliente potencial a la derecha, seleccione su nombre en la lista de la izquierda. Para volver a la lista completa, seleccione **[!UICONTROL Ver todos los posibles clientes]**.
+1. Para leer la línea de asunto y el cuerpo completos de un punto de contacto, expándalo.
+
+### Revisar controles de calidad
+
+El gráfico **[!UICONTROL Comprobaciones de calidad]** puntúa los borradores de 0 a 100 en cinco comprobaciones:
+
+* **[!UICONTROL Coincidencia de instrucciones de flujo de trabajo]**: El grado en que el borrador sigue sus instrucciones de punto de contacto, con afirmaciones fácticas respaldadas por la información disponible.
+* **[!UICONTROL Coincidencia de instrucciones personalizadas]**: Qué tan bien sigue el borrador tus instrucciones personalizadas de tono, redacción y estilo de escritura.
+* **[!UICONTROL Preparación para copiar]**: Si el asunto y el cuerpo contienen una copia final para el destinatario, con la personalización resuelta y el material interno no incluido.
+* **[!UICONTROL Estilo de escritura natural]**: Indica si el borrador evita el lenguaje enlatado y el fraseo formulista.
+* **[!UICONTROL Corrección de formato]**: Indica si el borrador evita guiones largos y listas rotas no solicitados, e incluye vínculos de reunión correctamente colocados y con formato cuando es necesario.
+
+Para encontrar dónde los borradores necesitan trabajo, compare **[!UICONTROL Todos los posibles clientes]**, **[!UICONTROL Superó todas las comprobaciones]** y **[!UICONTROL Marcado para revisión]**. Para ver lo que mide un cheque y la puntuación de cada grupo, elija el cheque.
+
+Cada punto de contacto muestra **[!UICONTROL se han superado todas las comprobaciones]** o **[!UICONTROL se necesitan modificaciones]**. Para un cliente potencial marcado, un banner identifica cuántas comprobaciones deben revisarse y vincula a los pasos afectados.
+
+1. Para abrir el punto de contacto afectado, seleccione su vínculo de paso en el titular.
+1. Expanda el punto de contacto marcado **[!UICONTROL Ediciones necesarias]**.
+1. En **[!UICONTROL Razonamiento]**, revise la **[!UICONTROL cita del borrador]**, el **[!UICONTROL problema]** y la **[!UICONTROL corrección sugerida]**.
+1. Edite o vuelva a escribir el borrador y, a continuación, revise el resultado antes de aprobarlo.
+
+### Omitir la revisión de un cliente potencial marcado
+
+Omita la revisión solo después de leer los borradores marcados y decidir que son adecuados para enviarlos por escrito. Al omitir la revisión, se anulan las comprobaciones marcadas y se marca el cliente potencial **[!UICONTROL Aprobado y listo para enviar]**.
+
+1. Select muestra el cliente potencial marcado y lee los puntos de contacto afectados.
+1. Select **[!UICONTROL Omitir revisión]** en el banner.
+1. Revise la confirmación y confirme que desea omitir la revisión.
+
+La acción se ha registrado en la **[!UICONTROL actividad]** del posible cliente. Para revertirlo, seleccione **[!UICONTROL Deshacer]** en el mensaje de confirmación.
+
+### Reescribir borradores de clientes potenciales seleccionados
+
+Para cambiar los borradores de varios clientes potenciales sin reiniciar el flujo de trabajo saliente, use **[!UICONTROL Reescribir]**.
+
+1. En **[!UICONTROL Revisar puntos de contacto]**, seleccione clientes potenciales usando sus casillas de verificación.
+1. Select **[!UICONTROL Reescribir]**.
+1. Para los clientes potenciales con borradores existentes, elija todos los puntos de contacto o puntos de contacto específicos. Agregue instrucciones personalizadas si es necesario, como `Focus on the prospect's recent funding round`.
+1. Confirme la reescritura y, a continuación, revise los nuevos borradores y los resultados de la comprobación de calidad.
+
+Para los posibles clientes en **[!UICONTROL No generado]**, la reescritura genera borradores para todos los puntos de contacto mediante las instrucciones de punto de contacto del flujo de trabajo saliente. Puede seleccionar estos clientes potenciales junto con los que ya tienen borradores. La selección del punto de contacto y las instrucciones personalizadas se aplican a los borradores existentes; los demás posibles clientes reciben borradores para todos los puntos de contacto.
+
+Para reescribir un solo correo electrónico en el editor, usa **[!UICONTROL Generar con IA]**.
 
 ### Lea el razonamiento de IA
 
@@ -252,15 +299,17 @@ Para cambios estructurales o de énfasis, use **[!UICONTROL Generar con IA]**. A
 
 La aprobación activa la cadencia de un cliente potencial. El sistema no envía correos electrónicos a un cliente potencial hasta que usted los aprueba e inscribe.
 
+Para un cliente potencial marcado, corrija los borradores antes de la aprobación o use [Omitir revisión](#skip-review-for-a-flagged-prospect) para anular las comprobaciones marcadas. Omitir revisión marca al posible cliente **[!UICONTROL Aprobado y listo para enviar]**.
+
 1. En **[!UICONTROL Revisar puntos de contacto]**, seleccione los posibles clientes cuyos correos electrónicos ha revisado y está listo para enviar.
 
    Utilice casillas de verificación individuales o la casilla de verificación select-all. Compruebe el recuento seleccionado, anule la selección de cualquier posible cliente que no esté listo para aprobar o borre la selección y vuelva a empezar.
 
-1. Seleccione **[!UICONTROL Aprobar e inscribir clientes potenciales]** en la esquina inferior derecha.
+1. Select **[!UICONTROL Apruebe e inscriba a los posibles clientes]** en la esquina inferior derecha.
 
 La selección de los posibles clientes no aprueba sus correos electrónicos ni envía mensajes de divulgación. Los requisitos de aprobación e idoneidad se aplican a las selecciones masivas como a los posibles clientes individuales.
 
-Los correos electrónicos aprobados se envían según los días seleccionados, la ventana de envío, la opción de horas activas y la configuración de zona horaria del flujo de trabajo saliente. Un punto de contacto con retraso cero envía inmediatamente; cada otro punto de contacto sigue su retraso configurado. Los posibles clientes no aprobados permanecen en **[!UICONTROL Listo para revisión]**.
+Los correos electrónicos aprobados se envían según los días seleccionados, la ventana de envío, la opción de horas activas y la configuración de zona horaria del flujo de trabajo saliente. Un punto de contacto con retraso cero envía inmediatamente; cada otro punto de contacto sigue su retraso configurado. Los clientes potenciales que esperan aprobación permanecen disponibles en **[!UICONTROL puntos de contacto de revisión]**, agrupados bajo **[!UICONTROL Superado todas las comprobaciones]** o **[!UICONTROL Marcado para revisión]**. Los clientes potenciales sin borradores aparecen en **[!UICONTROL No generado]**.
 
 ## Compartir un flujo de trabajo saliente
 
@@ -277,6 +326,7 @@ Cuando inscriba clientes potenciales en un flujo de trabajo saliente compartido,
 Utilice estos filtros para mantener centrados los flujos de trabajo salientes compartidos y los resultados:
 
 * En **[!UICONTROL clientes potenciales comprometidos]** y **[!UICONTROL Rendimiento]**, use **[!UICONTROL Inscrito por]** para filtrar los posibles clientes por el usuario que los inscribió. El filtro toma como valor predeterminado los posibles clientes que ha inscrito.
+* En la ficha **[!UICONTROL Información general]** de la página Flujos de trabajo salientes, use **[!UICONTROL Inscrito por]** para filtrar los resultados. Consulte [Resumen de los flujos de trabajo salientes](#review-the-outbound-workflows-overview).
 * En la ficha **[!UICONTROL Examinar]**, use el filtro para compartir para seleccionar **[!UICONTROL Compartido por mí]**, **[!UICONTROL Compartido conmigo]**, **[!UICONTROL Privado]** o **[!UICONTROL Todos]**.
 
 ## Revisar y enviar respuestas de borrador de IA
@@ -284,13 +334,13 @@ Utilice estos filtros para mantener centrados los flujos de trabajo salientes co
 Cuando un cliente potencial responda a un correo electrónico de flujo de trabajo saliente, puede revisar, editar y enviar una respuesta de borrador de inteligencia artificial desde la vista **[!UICONTROL Clientes potenciales comprometidos]** del flujo de trabajo sin cambiar a Tareas. Para saber cómo el borrador usa el contexto de conversación y qué mensajes necesitan una respuesta personal, consulte [Responder a un cliente potencial con una sugerencia del agente](tasks.md#reply-to-a-prospect-with-an-agent-suggestion).
 
 1. Abra el flujo de trabajo saliente y seleccione **[!UICONTROL Clientes potenciales comprometidos]**.
-1. Seleccione la etiqueta **[!UICONTROL AI draft reply to review]** junto a un cliente potencial.
+1. Select agregó la etiqueta **[!UICONTROL AI draft reply to review]** junto a un cliente potencial.
 
    El icono de información de la etiqueta explica que el cliente potencial respondió y que hay un borrador listo. También puede encontrar el borrador debajo del correo electrónico al que responde en los puntos de contacto del posible cliente, con la etiqueta **[!UICONTROL Responder a este correo electrónico]**.
 
 1. Lea el mensaje del posible cliente, que aparece encima de la respuesta sugerida.
 1. Edite el borrador según sea necesario.
-1. Seleccione **[!UICONTROL Aprobar y enviar]** para enviar la respuesta o **[!UICONTROL Rechazar respuesta]** para descartarla.
+1. Select **[!UICONTROL Apruebe y envíe]** para enviar la respuesta o **[!UICONTROL Rechace la respuesta]** para descartarla.
 
    Después de realizar una de estas acciones, aparece una confirmación.
 
@@ -323,6 +373,29 @@ Para cambiar los puntos de contacto de un flujo de trabajo saliente en ejecució
 
 En la página **[!UICONTROL Flujos de trabajo salientes]**, la pestaña **[!UICONTROL Examinar]** muestra todos los flujos de trabajo salientes que tiene disponibles. Cada tarjeta muestra el objetivo, los puntos de contacto configurados y las métricas de rendimiento. Utilice esta vista para monitorizar flujos de trabajo salientes, revisar borradores, agregar clientes potenciales o duplicar un flujo de trabajo.
 
+### Revise la información general sobre flujos de trabajo salientes
+
+Para ver los resultados en los flujos de trabajo salientes, seleccione la pestaña **[!UICONTROL Información general]** en la página **[!UICONTROL Flujos de trabajo salientes]**.
+
+![Información general sobre flujos de trabajo salientes con el filtro Inscrito por desactivado para mostrar los resultados de toda la organización](assets/outbound-workflows-overview.png){width="800" zoomable="yes"}
+
+El filtro **[!UICONTROL Inscrito por]** toma el valor predeterminado de todos los usuarios, incluidos los administradores. Para ver los resultados de toda la organización, borre el filtro. Use **[!UICONTROL Período de tiempo]** para elegir la ventana de informes.
+
+La descripción general incluye estos mosaicos:
+
+* **[!UICONTROL Perspectivas activas]**
+* **[!UICONTROL Correos electrónicos enviados]**
+* **[!UICONTROL Aperturas de correo electrónico]**
+* **[!UICONTROL Clics en correos electrónicos]**
+* **[!UICONTROL Respuestas de correo electrónico]**
+* **[!UICONTROL Reuniones reservadas]**
+
+El gráfico **[!UICONTROL Actividad en el tiempo]** muestra la participación por correo electrónico y las reuniones reservadas durante el período seleccionado. **[!UICONTROL El posible cliente]** muestra los clientes potenciales comprometidos, activos y completados.
+
+Los recuentos de mosaicos, gráficos y clientes potenciales comprometidos y activos siguen el filtro **[!UICONTROL Inscrito por]** y el período de tiempo seleccionado. **[!UICONTROL Perspectivas completadas]** es un recuento permanente y no sigue estos controles.
+
+Para el mismo filtro y período de tiempo, **[!UICONTROL Perspectivas activas]** y **[!UICONTROL Reuniones reservadas]** coinciden con la ficha **[!UICONTROL Información general]** en [Rendimiento de salida](performance.md#overview-tab). Reuniones reservadas cuenta las reservas realizadas durante el período seleccionado, en lugar de los posibles clientes cuyo estado actual sea Reunión reservada.
+
 ## Bandeja de salida de correo
 
 La [Bandeja de salida de correo electrónico](email-outbox.md) enumera los mensajes de correo electrónico automatizados enviados en su nombre y las respuestas.
@@ -346,10 +419,11 @@ Las reuniones reservadas también se registran en la persona coincidente de Mark
 ## Prácticas recomendadas de flujo de trabajo saliente
 
 * **Definir una meta específica.** El direccionamiento, la cadencia y los correos electrónicos se derivan del objetivo. Indique el resultado que desea que alcance el flujo de trabajo saliente.
-* **Finalizar mensajes de punto de contacto antes de la generación por cliente potencial.** Después de la generación masiva, los cambios se suelen realizar de un cliente potencial a la vez.
-* **Usar razonamiento como comprobación de calidad.** Si se enfatiza la señal incorrecta o falta una señal relevante, edite el correo electrónico o revise el mensaje del punto de contacto y vuelva a generar la cadencia.
+* **Finalizar mensajes de punto de contacto antes de la generación por cliente potencial.** Revise las instrucciones compartidas antes de generar borradores. Para perfeccionar los borradores existentes de varios posibles clientes, use **[!UICONTROL Reescribir]**.
+* **Usar razonamiento como comprobación de calidad.** Si se enfatiza la señal incorrecta o falta una señal relevante, edite el correo electrónico o vuelva a escribir los borradores seleccionados con instrucciones más claras.
 * **Hacer coincidir la herramienta de edición con el cambio.** Utilice ediciones directas para la redacción y el tono. Use **[!UICONTROL Generar con IA]** para reestructurar o reformular.
 * **Aprobar solo lo que ha revisado.** Amplíe los puntos de contacto, lea el contenido y perfeccione lo que necesite antes de inscribirse.
+* **Empiece con borradores marcados.** Select **[!UICONTROL Marcado para revisión]** y use cada **[!UICONTROL corrección sugerida]** para resolver problemas. Omita la revisión solo después de leer los borradores y decidir que son adecuados para enviarlos por escrito.
 
 >[!MORELIKETHIS]
 >

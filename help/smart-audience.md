@@ -4,15 +4,19 @@ description: Aprenda a utilizar la audiencia inteligente (Beta) para crear lista
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 badgeBeta: label="Beta" type="Informative"
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1351'
+source-wordcount: '1374'
 ht-degree: 0%
 ---
 
 # Audiencia inteligente (Beta)
 
 La audiencia inteligente (Beta) le ayuda a encontrar las cuentas y las personas que seguirán trabajando en [!DNL Adobe Marketo Qualifier]. Describa la audiencia en lenguaje sencillo, perfeccione la lista de cuentas con datos de CRM y señales de crecimiento, busque posibles clientes relevantes y añada los posibles clientes seleccionados a un flujo de trabajo saliente.
+
+Para abrir la página de aterrizaje, seleccione **[!UICONTROL Audiencia inteligente]** en el panel de navegación izquierdo.
+
+![Página de aterrizaje de audiencia inteligente con una audiencia de ejemplo y mensajes de inicio](assets/smart-audience-default.png){width="800" zoomable="yes"}
 
 Trabaje en la vista de lista con su cuadrícula, filtros y botones, o utilice el gráfico para describir lo que desea. Ambos funcionan en la misma lista: los cambios en uno aparecen en el otro. Si no aparece un cambio de inmediato, seleccione **[!UICONTROL Actualizar]**.
 
@@ -142,7 +146,7 @@ Revise el razonamiento y los datos disponibles antes de decidir con quién poner
 Después de revisar los posibles clientes, agregue los que desee a un flujo de trabajo saliente existente.
 
 1. En la ficha **[!UICONTROL Posibles clientes]**, filtre y seleccione los posibles clientes que desee. Por ejemplo, seleccione posibles clientes con una dirección de correo electrónico y una puntuación mínima de 70.
-1. Seleccione **[!UICONTROL Agregar a flujo de trabajo saliente]**.
+1. Select **[!UICONTROL Agregar al flujo de trabajo saliente]**.
 1. Seleccione el flujo de trabajo y confirme.
 1. Revise la confirmación. La columna **[!UICONTROL Flujo de trabajo]** muestra **[!UICONTROL Asignado]** para los posibles clientes agregados.
 
