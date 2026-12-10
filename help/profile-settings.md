@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
+source-git-commit: 92d32a16dfd0db17d152b5c50deea23c08e0c55f
 workflow-type: tm+mt
-source-wordcount: '459'
+source-wordcount: '475'
 ht-degree: 2%
 ---
 
@@ -42,9 +42,9 @@ En la pestaña **[!UICONTROL Configuración de correo electrónico]**, configure
 
 ![Contexto del correo electrónico](assets/profile-email-instructions.png)
 
-Use **[!UICONTROL Contexto del borrador del correo electrónico]** para establecer el tono, la estructura y el estilo del correo electrónico, de modo que los correos electrónicos sean coherentes.
+Para establecer el tono, la estructura y el estilo del correo electrónico de forma coherente, abra la pestaña **[!UICONTROL Instrucciones de correo electrónico]** en Configuración del perfil. También puede acceder a la configuración del perfil seleccionando **[!UICONTROL Personalizar el estilo de escritura]** sobre la secuencia de puntos de contacto de un flujo de trabajo saliente.
 
-Escriba su contexto en una marca sin formato en el área de **[!UICONTROL Contexto de borrador de correo electrónico]**.
+Escriba su contexto en una marca sin formato en el área de **[!UICONTROL instrucciones de correo electrónico]**.
 Utilícelo para definir lo siguiente:
 
 * Tono y voz
