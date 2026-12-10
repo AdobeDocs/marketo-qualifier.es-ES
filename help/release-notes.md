@@ -1,5 +1,5 @@
 ---
-title: '[!DNL Adobe Marketo Qualifier] notas de la versión'
+title: Notas de la versión de [!DNL Adobe Marketo Qualifier]
 description: Descubra las novedades de [!DNL Adobe Marketo Qualifier].
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
@@ -9,17 +9,18 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1b13b182b776816186d45362d06076d94d69eb68
+source-git-commit: 92d32a16dfd0db17d152b5c50deea23c08e0c55f
 workflow-type: tm+mt
-source-wordcount: '1185'
+source-wordcount: '1228'
 ht-degree: 8%
 ---
-# Notas de la versión de [!DNL Adobe Marketo Qualifier]
+# [!DNL Adobe Marketo Qualifier] notas de la versión
 
 ## Próxima versión
 
 La fecha de publicación de estas actualizaciones está por determinar.
 
+* Escriba correos electrónicos de punto de contacto en el nuevo editor mediante copia fija, secciones escritas por IA o ambas. Personalice los asuntos y los cuerpos con tokens de CRM y Marketo y texto de reserva, inserte el vínculo de reserva y previsualice el correo electrónico de un cliente potencial antes de añadir clientes potenciales. [Más información](outbound-workflows.md#step-3-generate-and-review-touchpoints).
 * Revise los borradores en la página Revisar puntos de contacto rediseñada. Vea qué clientes potenciales superaron todas las comprobaciones, se marcaron para su revisión o no se pudieron generar y compare las puntuaciones en cinco comprobaciones de calidad. Use comentarios específicos para corregir borradores, omitir la revisión cuando un borrador sea adecuado como escrito o volver a escribir borradores para los posibles clientes seleccionados. [Más información](outbound-workflows.md#review-and-refine-generated-emails).
 * Las pestañas Información general de Flujos de trabajo salientes y Rendimiento saliente se abren con sus propios resultados y muestran los mismos números de clientes potenciales activos y reuniones reservadas para el mismo filtro y periodo de tiempo. Borre el filtro para ver toda la organización. Ordene la tabla Campañas en Rendimiento de salida por cualquier columna. [Más información](performance.md#overview-tab).
 

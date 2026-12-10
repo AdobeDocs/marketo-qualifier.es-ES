@@ -1,6 +1,6 @@
 ---
 title: Crear y administrar flujos de trabajo salientes
-description: Aprenda a crear, compartir, revisar y administrar flujos de trabajo salientes generados por IA en [!DNL Adobe Marketo Qualifier] para ejecutar cadencias de alcance impulsadas por objetivos.
+description: Obtenga información sobre cómo crear flujos de trabajo salientes, escribir y obtener una vista previa de correos electrónicos de puntos de contacto personalizados, y revisar la divulgación en [!DNL Adobe Marketo Qualifier].
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 TQID: 'https://experienceleague.adobe.com/n3FbuiM2zF9QSqaKx1bhBSdbsf-w7vEsEGjCQTBo3g4'
@@ -21,15 +21,15 @@ topic_v2:
     internal-label: Artificial intelligence
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
+source-git-commit: 92d32a16dfd0db17d152b5c50deea23c08e0c55f
 workflow-type: tm+mt
-source-wordcount: '4244'
+source-wordcount: '5279'
 ht-degree: 0%
 ---
 
 # Flujos de trabajo salientes
 
-Un flujo de trabajo saliente es una cadencia de alcance orientada a objetivos. El objetivo y los criterios de segmentación se definen. A continuación, IA propone una cadencia multitáctil y escribe contenido de correo electrónico personalizado para cada cliente potencial. Antes de activar la cadencia, revise y apruebe cada correo electrónico.
+Un flujo de trabajo saliente es una cadencia de alcance orientada a objetivos. El objetivo y los criterios de segmentación se definen. A continuación, IA propone una cadencia multitáctil. Escriba el contenido del correo electrónico usted mismo, utilice secciones escritas por IA o combine ambas. Antes de activar la cadencia, revise y apruebe cada correo electrónico.
 
 Para examinar sus flujos de trabajo, seleccione **[!UICONTROL Flujos de trabajo salientes]** en el panel de navegación izquierdo.
 
@@ -40,7 +40,7 @@ Un flujo de trabajo saliente conecta cuatro elementos:
 * **Objetivo**: el resultado que desea obtener de la divulgación, como reservar una llamada de contacto o aumentar el registro de eventos.
 * **Filtros de segmentación**: condiciones que determinan qué clientes potenciales son elegibles.
 * **Cadencia de punto de contacto**: la secuencia ordenada de pasos de correo electrónico, llamada de teléfono y LinkedIn In InMail.
-* **Contenido de correo electrónico personalizado**: contenido generado por IA basado en el perfil del posible cliente, el contexto de la cuenta, el historial de participación y las noticias recientes.
+* **Contenido de correo electrónico personalizado**: copia fija, tokens de personalización, preguntas de datos y secciones escritas por IA que se resuelven para cada posible cliente.
 
 La API utiliza el objetivo para sugerir filtros de direccionamiento, diseñar la cadencia, redactar mensajes de punto de contacto y personalizar cada correo electrónico generado.
 
@@ -51,7 +51,11 @@ La API utiliza el objetivo para sugerir filtros de direccionamiento, diseñar la
 | **Flujo de trabajo saliente** | Una actividad saliente reutilizable definida por un objetivo, filtros de objetivo, cadencia y configuración. |
 | **Meta** | Lo que debe lograr el alcance. |
 | **Punto de contacto** | Un paso en la cadencia (correo electrónico, llamada de teléfono o LinkedIn In InMail), programado en relación con la inscripción. |
-| **Mensaje de Touchpoint** | Instrucciones que sigue la IA al generar una línea de asunto y un cuerpo de correo electrónico para un cliente potencial, incluidos el tono, la longitud, el enfoque y el call to action. |
+| **Contenido de punto de contacto** | El asunto y el cuerpo que configure para un paso del correo electrónico, incluido texto fijo, tokens de personalización, preguntas de datos e instrucciones de IA. |
+| **Token de Personalization** | Un marcador de posición para un campo CRM o Marketo, con texto predeterminado opcional cuando el cliente potencial no tiene valor. |
+| **Pregunta de datos** | Una pregunta cuya respuesta se recupera de los datos de Marketo del cliente potencial y se inserta en el correo electrónico. |
+| **instrucción de IA** | Instrucciones para una sección específica que AI escribe para cada posible cliente, mientras que el texto fuera de la instrucción permanece tal y como está escrito. |
+| **Vista previa** | Un correo electrónico de ejemplo generado para un cliente potencial seleccionado para que pueda comprobar el punto de contacto antes de añadir clientes potenciales. La vista previa no envía un correo electrónico ni inscribe al cliente potencial. |
 | **Cadencia** | La secuencia completa de puntos de contacto: cuántos, en qué orden y en qué días. |
 | **Filtro de segmentación** | Condición que limita el flujo de trabajo saliente a un subconjunto de clientes potenciales. |
 | **Borrador** | Un correo electrónico generado que aún no se ha aprobado. Cada borrador muestra si ha pasado todas las comprobaciones de calidad o si necesita ediciones. |
@@ -121,21 +125,125 @@ Si otro representante ya se está poniendo en contacto con el posible cliente, [
 
 ### Configuración de puntos de contacto {#step-3-generate-and-review-touchpoints}
 
-Después de configurar el direccionamiento, la IA analiza el objetivo y los criterios de direccionamiento, define la cadencia y escribe un mensaje para cada punto de contacto. La cadencia puede incluir pasos de correo electrónico, llamada de teléfono y LinkedIn In InMail.
+Después de configurar el direccionamiento, la IA analiza el objetivo y los criterios de direccionamiento, define la cadencia y sugiere contenido para cada punto de contacto. La cadencia puede incluir pasos de correo electrónico, llamada de teléfono y LinkedIn In InMail.
 
-Los puntos de contacto utilizan un diseño de secuencia que facilita el análisis del orden de los pasos.
+Para configurar un correo electrónico durante la creación del flujo de trabajo, abra **[!UICONTROL Puntos de contacto]**, seleccione su paso en la secuencia y seleccione **[!UICONTROL Editar]**. Para cambiar un flujo de trabajo existente, abra **[!UICONTROL Configuraciones]** > **[!UICONTROL Objetivos y puntos de contacto]** y seleccione el paso de correo electrónico.
 
-![Puntos de contacto](assets/create-workflow-touchpoints.png){width="800" zoomable="yes"}
+![Editor de puntos de contacto con un asunto, una copia fija, un token de CRM con texto predeterminado, una instrucción de IA y un vínculo de reserva](assets/touchpoint-editor-content.png){width="800" zoomable="yes"}
 
-Para leer su mensaje, expanda un punto de contacto de correo electrónico. El mensaje guía la IA a medida que escribe el correo electrónico de cada posible cliente, incluidos el tono, la longitud, el enfoque y el CTA.
+El editor le permite controlar qué partes permanecen fijas y qué partes cambian para cada posible cliente:
 
-Para insertar un campo en el asunto o el cuerpo del correo electrónico, seleccione **[!UICONTROL Personalizar]** en el editor de correo electrónico. Los tokens de CRM y Marketo rellenan los valores de cliente potencial, con texto de reserva opcional para los valores que faltan.
+| Contenido | Qué sucede con cada posible cliente |
+| --- | --- |
+| Texto fijo | Su redacción se mantiene tal como está escrita. |
+| Token de Personalization | El valor del campo CRM o Marketo seleccionado reemplaza al token, o su texto predeterminado se utiliza cuando falta el valor. |
+| Pregunta de datos | La respuesta de los datos de Marketo del cliente potencial se inserta en el correo electrónico. |
+| Instrucción de IA | AI escribe la sección marcada siguiendo sus instrucciones y el contexto disponible del cliente potencial. |
+| Vínculo de reserva | El vínculo de reserva configurado se inserta con el texto para mostrar que elija. |
 
-Para los posibles clientes, los tokens de contacto y cuenta utilizan los registros vinculados del posible cliente. Por ejemplo, utilice un token de puesto de trabajo de contacto para personalizar el correo electrónico de un posible cliente con la función del contacto vinculado. El selector de tokens identifica el objeto de origen para que pueda distinguir los campos de posible cliente, contacto y cuenta con el mismo nombre.
+Un correo electrónico sin instrucciones de IA es un correo electrónico estático: su cuerpo mantiene la redacción, con los marcadores de posición de personalización rellenados. No hay ninguna configuración de correo electrónico estático independiente. Un asunto en blanco se maneja por separado: AI escribe una línea de asunto para cada posible cliente, incluso cuando usted mismo escribió el cuerpo.
 
-Los tokens de CRM para campos que se vinculan a otro registro insertan el nombre de ese registro, como el nombre de la campaña, en lugar de su ID.
+Para ver una explicación interactiva del editor sin cambiar el contenido, expande **[!UICONTROL Ver cómo funciona]**.
 
-Para insertar el vínculo de reserva, seleccione **[!UICONTROL Reserva de reunión]** e introduzca el texto del vínculo. Deje el texto vacío para mostrar **[!UICONTROL Reservar una reunión]**. Ver [reserva de reunión](#meeting-booking).
+#### Escriba el asunto y el cuerpo
+
+1. Para usar tu propio asunto, escríbelo en **[!UICONTROL Asunto]**.
+
+   Puede incluir tokens de personalización en el asunto. Deje el asunto en blanco si desea que AI lo escriba para cada posible cliente.
+
+1. Escriba el texto principal que desea mantener sin cambios.
+1. Utilice la barra de herramientas de formato para aplicar énfasis, listas, alineación o vínculos.
+1. Añada tokens de personalización, preguntas de datos o secciones escritas por IA donde el contenido debe variar.
+
+La firma de correo electrónico configurada en [Configuración de perfil](profile-settings.md#email-settings) se anexa automáticamente. Evite escribir la misma firma en cada punto de contacto.
+
+#### Insertar tokens de personalización y texto de reserva
+
+Utilice tokens para valores que ya existen en CRM o Marketo, en lugar de pedir a AI que invente un nombre, un título o una compañía.
+
+1. Coloque el cursor donde el valor deba aparecer en el asunto o en el cuerpo.
+1. Select **[!UICONTROL Personalizar]** y, a continuación, elegir **[!UICONTROL CRM]** o **[!UICONTROL Marketo]**.
+1. Busque o examine los campos disponibles y seleccione un token.
+
+   Los campos CRM se agrupan por objeto de origen, incluidos **[!UICONTROL Posible cliente]**, **[!UICONTROL Contacto]** y **[!UICONTROL Cuenta]**. Compruebe el origen cuando varios objetos tengan campos con el mismo nombre.
+
+1. Para controlar un valor de campo que falta, escriba el texto de reserva en **[!UICONTROL Valor predeterminado]** y seleccione **[!UICONTROL Agregar valor predeterminado]**.
+
+   Por ejemplo, use `there` como valor predeterminado para un token de nombre, de modo que el saludo indique `Hello there,` cuando falte el nombre.
+
+   ![Editor de valores predeterminado para un token de nombre de CRM con texto de reserva](assets/touchpoint-token-fallback.png){width="800" zoomable="yes"}
+
+1. Para cambiar la reserva más adelante, seleccione el token insertado, edite **[!UICONTROL Valor predeterminado]** y seleccione **[!UICONTROL Actualizar]**.
+
+También puede escribir `/` en el asunto o en el cuerpo para abrir la inserción del token.
+
+Para los posibles clientes, los tokens de contacto y cuenta utilizan los registros vinculados del posible cliente. Por ejemplo, utilice un token de puesto de trabajo de contacto para personalizar el correo electrónico de un posible cliente con la función del contacto vinculado. Los tokens de CRM para campos que se vinculan a otro registro insertan el nombre de ese registro, como el nombre de la campaña, en lugar de su ID.
+
+#### Inserción de una pregunta de datos
+
+Utilice una pregunta de datos cuando necesite una respuesta sobre la actividad de Marketo del cliente potencial en lugar de un único campo almacenado. Por ejemplo, pregunte por la participación significativa más reciente del posible cliente o por el último evento al que asistió.
+
+1. Coloque el cursor donde debería aparecer la respuesta y seleccione **[!UICONTROL Personalizar]** > **[!UICONTROL Marketo]**.
+
+   ![Menú de personalización de Marketo con preguntas de datos sugeridas y la opción Escriba su propia pregunta](assets/touchpoint-marketo-questions.png){width="800" zoomable="yes"}
+
+1. Select tiene una pregunta sugerida, como **[!UICONTROL Participación reciente]**, o selecciona **[!UICONTROL Escriba su propia pregunta]** y escriba la pregunta en el marcador de posición insertado.
+1. Previsualice el punto de contacto de los posibles clientes con y sin actividad relevante antes de utilizar la respuesta en alcance.
+
+Mantenga la copia que la rodea apropiada para la respuesta. Una pregunta inserta una respuesta en su posición; utilice una instrucción de IA en su lugar cuando desee que AI escriba una oración o un párrafo completo.
+
+#### Agregar secciones escritas por IA
+
+Utilice las instrucciones de IA solo para las partes que deben escribirse para cada cliente potencial. Mantener la redacción aprobada fuera de la instrucción.
+
+1. Para agregar una instrucción nueva, coloque el cursor en el cuerpo y seleccione **[!UICONTROL Escribir con IA]**.
+1. Introduzca lo que AI debe escribir en la sección resaltada.
+
+   Por ejemplo, escriba `Write one brief sentence about lead qualification for a software marketing leader. Use no claims about recent activity.`
+
+1. Para convertir el texto existente en una instrucción, seleccione ese texto y seleccione **[!UICONTROL Escribir con IA]**.
+1. Previsualice el correo electrónico para comprobar tanto la sección escrita por IA como la copia fija que la rodea.
+
+El editor muestra un recuento de tokens de personalización e instrucciones de IA debajo del cuerpo. Utilice el resaltado y los recuentos para comprobar que el texto que desea enviar textualmente no se ha marcado como instrucción de inteligencia artificial.
+
+Para ajustar la guía de escritura compartida, seleccione **[!UICONTROL Personalizar estilo de escritura]** encima de la secuencia y, a continuación, abra **[!UICONTROL Instrucciones de correo electrónico]** en la configuración del perfil. Consulte [Contexto de borrador de correo electrónico](profile-settings.md#email-drafting-context).
+
+#### Inserte el vínculo de reserva
+
+Configure el vínculo de reserva en [Configuración del perfil](profile-settings.md#calendar-configuration) antes de utilizarlo en el alcance.
+
+1. Coloque el cursor donde desee el vínculo y seleccione **[!UICONTROL Insertar vínculo de reserva]**.
+1. En **[!UICONTROL Mostrar como]**, escriba el texto que debe ver el destinatario.
+
+   Por ejemplo, escriba `Explore lead qualification together` o déjelo vacío para usar **[!UICONTROL Reservar una reunión]**.
+
+1. Select **[!UICONTROL Agregar etiqueta]**.
+
+Para cambiar el texto más adelante, seleccione el marcador de posición de vínculo de reserva y actualice su etiqueta. Consulte [Reserva de reunión](#meeting-booking) para obtener información sobre el comportamiento y el seguimiento de reservas.
+
+#### Previsualización de un correo electrónico para un cliente potencial
+
+Previsualice cada punto de contacto de correo electrónico antes de añadir posibles clientes. La vista previa solo genera una muestra; no envía un correo electrónico ni inscribe al cliente potencial seleccionado.
+
+1. En el paso del correo electrónico, cambie de **[!UICONTROL Editar]** a **[!UICONTROL Vista previa]**.
+1. Junto a **[!UICONTROL Para]**, seleccione **[!UICONTROL Elegir origen del cliente prospecto]**.
+1. Elija **[!UICONTROL posibles clientes]**, **[!UICONTROL Contactos]**, **[!UICONTROL Lista de personas]** o **[!UICONTROL Aspectos destacados de marketing]** y, a continuación, seleccione un cliente potencial.
+1. Espere a que termine la vista previa y revise el asunto y el cuerpo resueltos.
+
+   Compruebe las secciones de redacción fija, valores de token, texto de reserva, respuestas de datos y escrito por IA. Compruebe también que un vínculo de reserva configurado y su firma aparecen como están previstos.
+
+   ![Vista previa de punto de contacto finalizada para un posible cliente ficticio, con saludo de reserva y una frase escrita por IA](assets/touchpoint-preview-result.png){width="800" zoomable="yes"}
+
+1. Para restringir el resultado, regresa a **[!UICONTROL Editar]**, cambia el contenido y cambia a **[!UICONTROL Vista previa]** nuevamente.
+1. Repita el proceso con algunos posibles clientes, incluidos los clientes con valores de campo que faltan.
+
+>[!NOTE]
+>
+>Una vista previa no es el correo electrónico final guardado para la divulgación. Los correos electrónicos finales se generan cuando se añaden clientes potenciales y los datos o el contexto actualizados pueden cambiar el contenido. La vista previa no reemplaza a [al revisar y aprobar los correos electrónicos finales](#review-and-refine-generated-emails).
+
+#### Configuración del retraso del punto de contacto
+
+En **[!UICONTROL Enviar]**, seleccione **[!UICONTROL Ahora]** sin esperar. Para agregar un retraso, selecciona **[!UICONTROL Después de]**, ingresa una cantidad y elige **[!UICONTROL Días]**, **[!UICONTROL Horas]** o **[!UICONTROL Minutos]**. El retraso es relativo a la inscripción en el primer punto de contacto o la finalización del punto de contacto anterior para pasos posteriores. La ventana de envío del flujo de trabajo sigue controlando cuándo se pueden enviar correos electrónicos.
 
 #### Regeneración de la cadencia
 
@@ -145,17 +253,15 @@ Si la cadencia no es la deseada, seleccione **[!UICONTROL Volver a generar]** e 
 * `Lead with an executive briefing offer in the first email`
 * `Add a nurture touch focused on a relevant case study`
 
-AI reescribe la cadencia completa en función de sus instrucciones. Para ajustar un punto de contacto de correo electrónico, edite su mensaje en lugar de regenerar toda la cadencia.
-
-Establezca un retraso de punto de contacto en días, horas y minutos. Establezca los días, horas y minutos en `0` para enviar el punto de contacto sin esperar después de inscribirse o finalizar el punto de contacto anterior. Utilice un retraso más largo para espaciar los puntos de contacto posteriores dentro de la cadencia.
+AI reescribe la cadencia completa en función de sus instrucciones. Para ajustar un punto de contacto de correo electrónico, edite su contenido en lugar de regenerar toda la cadencia.
 
 #### Uso del Centro de conocimiento en las indicaciones
 
-Si su organización ha creado un manual de [Centro de conocimiento](admin-settings.md#knowledge-center), consulte el manual. Asigne un nombre al documento y describa el contexto que desea utilizar. Por ejemplo, escriba `Use the ABC positioning guide from the Knowledge Center and focus on the security value proposition`.
+Si su organización ha creado un manual de [Centro de conocimiento](admin-settings.md#knowledge-center), consulte la guía en una instrucción de IA. Asigne un nombre al documento y describa el contexto que desea utilizar. Por ejemplo, escriba `Use the ABC positioning guide from the Knowledge Center and focus on the security value proposition`.
 
-Cuando la cadencia y las indicaciones estén listas, continúe con la configuración.
+Cuando la cadencia y el contenido estén listos, continúe con la configuración.
 
-Restrinja las indicaciones del punto de contacto antes de generar correos electrónicos de clientes potenciales. AI utiliza estos mensajes para cada cliente potencial seleccionado.
+Refine y previsualice el contenido del punto de contacto antes de generar correos electrónicos de clientes potenciales. Se utiliza la misma plantilla para cada cliente potencial seleccionado.
 
 ### Configuración del flujo de trabajo saliente {#step-4-configure-outbound-workflow-settings}
 
@@ -200,7 +306,7 @@ AI genera un correo electrónico personalizado para cada cliente potencial y pun
 
 La página **[!UICONTROL Revisar puntos de contacto]** muestra el progreso a medida que los borradores se escriben, verifican y puntúan. El **[!UICONTROL resumen de generación]** muestra cuántos borradores de posibles clientes están listos mientras el resto se sigue escribiendo. El gráfico se rellena cuando terminan las comprobaciones y la página se actualiza automáticamente sin necesidad de actualizar. Para continuar trabajando durante la generación, seleccione **[!UICONTROL Notificar cuando esté listo]**.
 
-Para cada cliente potencial, la IA combina el mensaje del punto de contacto con los datos de la persona y la cuenta, el historial de participación y las noticias recientes para producir una línea de asunto y un cuerpo.
+Para cada cliente potencial, Marketo Qualifier resuelve las preguntas de datos y los tokens de personalización del punto de contacto y genera cualquier sección escrita por IA. Las instrucciones de IA pueden utilizar datos de persona y cuenta, historial de participación y noticias recientes. El texto fijo fuera de esas instrucciones permanece tal como está escrito.
 
 Los correos electrónicos generados utilizan cualquier dato adicional guardado en un cliente potencial, incluidos los [campos personalizados importados con el cliente potencial](prospects.md#build-your-prospect-list), por lo que los borradores son más relevantes. No hay una lista fija de campos admitidos, y los campos nuevos o personalizados funcionan sin una configuración adicional. La inteligencia artificial aplicada utiliza estos datos cuando son relevantes; si un cliente potencial no tiene datos adicionales, la generación de correo electrónico funciona como antes.
 
@@ -405,7 +511,7 @@ La [Bandeja de salida de correo electrónico](email-outbox.md) enumera los mensa
 La página de reservas personales en [!DNL Adobe Marketo Qualifier] permite a los posibles clientes programar sus horas de apertura desde el calendario de Outlook o Google conectado. Los tiempos aparecen en el huso horario del posible cliente.
 
 * **Vínculos de reserva**: conecta tu calendario y establece tu disponibilidad en [Configuración del perfil](profile-settings.md#calendar-configuration). Marketo Qualifier crea el vínculo de reserva y lo añade a los correos electrónicos de flujo de trabajo de salida. No es necesario crear, pegar ni mantener una dirección URL de programación.
-* **Colocación de cadencia**: Marketo Qualifier inserta el vínculo de reserva en los puntos relevantes de una cadencia. Para colocarlo usted mismo, seleccione **[!UICONTROL Reserva de reuniones]** en el editor de correo electrónico e introduzca el texto del vínculo, o déjelo vacío para mostrar **[!UICONTROL Reservar una reunión]**.
+* **Colocación de cadencia**: Marketo Qualifier inserta el vínculo de reserva en los puntos relevantes de una cadencia. Para colocarlo usted mismo, seleccione **[!UICONTROL Insertar vínculo de reserva]** en el editor de puntos de contacto e introduzca su propio texto en **[!UICONTROL Mostrar como]**, o déjelo vacío para mostrar **[!UICONTROL Reservar una reunión]**. Ver [Insertar el vínculo de reserva](#insert-your-booking-link).
 * **Pausa para reservas**: cuando un cliente potencial reserva una reunión, **[!UICONTROL Pausa para reservas de reuniones]** detiene más seguimientos. Consulte [Paso 4: Configurar los parámetros de flujo de trabajo de salida](#step-4-configure-outbound-workflow-settings).
 
 Los clientes potenciales introducen sus datos en un breve formulario de reserva y eligen un tiempo disponible. Los detalles del formulario se guardan en el cliente potencial en Marketo Qualifier y se envían a [!DNL Marketo Engage]. Después de realizar la reserva, el cliente potencial recibe el correo electrónico de confirmación configurado en su perfil. Puede incluir un vínculo de reunión de Microsoft Teams en la confirmación.
@@ -419,7 +525,8 @@ Las reuniones reservadas también se registran en la persona coincidente de Mark
 ## Prácticas recomendadas de flujo de trabajo saliente
 
 * **Definir una meta específica.** El direccionamiento, la cadencia y los correos electrónicos se derivan del objetivo. Indique el resultado que desea que alcance el flujo de trabajo saliente.
-* **Finalizar mensajes de punto de contacto antes de la generación por cliente potencial.** Revise las instrucciones compartidas antes de generar borradores. Para perfeccionar los borradores existentes de varios posibles clientes, use **[!UICONTROL Reescribir]**.
+* **Finalizar contenido de punto de contacto antes de la generación por posible cliente.** Compruebe qué piezas están fijas y cuáles son instrucciones de IA antes de generar borradores. Para perfeccionar los borradores existentes de varios posibles clientes, use **[!UICONTROL Reescribir]**.
+* **Previsualizar cada punto de contacto de correo electrónico con algunos posibles clientes.** Compruebe los tokens, el texto de reserva y las secciones escritas por IA antes de añadir posibles clientes, incluidos los casos en los que faltan valores de campo o actividad.
 * **Usar razonamiento como comprobación de calidad.** Si se enfatiza la señal incorrecta o falta una señal relevante, edite el correo electrónico o vuelva a escribir los borradores seleccionados con instrucciones más claras.
 * **Hacer coincidir la herramienta de edición con el cambio.** Utilice ediciones directas para la redacción y el tono. Use **[!UICONTROL Generar con IA]** para reestructurar o reformular.
 * **Aprobar solo lo que ha revisado.** Amplíe los puntos de contacto, lea el contenido y perfeccione lo que necesite antes de inscribirse.
